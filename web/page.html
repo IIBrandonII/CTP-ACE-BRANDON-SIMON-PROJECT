@@ -1,0 +1,138 @@
+<header id="page-header">
+  <div class="brand">
+    <div class="logo"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6z"/>
+      <path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+    <div>
+      <h1>NYC School Safety Map</h1>
+      <p>How safe is the walk to school, and how clean is the cafeteria? Explore New York City's middle and
+        high schools using public records on traffic crashes and health inspections.</p>
+    </div>
+  </div>
+  <dl class="stats">
+    <div><dd>__SCHOOLS_N__</dd><dt>schools mapped</dt></div>
+    <div><dd>__VICTIMS__</dd><dt>under-18 crash records</dt></div>
+    <div><dd>__INSPECTIONS__</dd><dt>cafeteria inspections</dt></div>
+  </dl>
+</header>
+
+<aside id="safety-panel">
+  <div id="near-you"></div>
+
+  <details id="filters">
+    <summary>Filter schools</summary>
+    <div class="grid">
+      <label class="field" for="f-borough">Borough<select id="f-borough"></select></label>
+      <label class="field" for="f-level">Level<select id="f-level"></select></label>
+      <label class="field" for="f-focus" style="grid-column: 1 / -1">Focus<select id="f-focus"></select></label>
+      <label class="check" for="f-safer"><input type="checkbox" id="f-safer"> Only schools rated safer than most for traffic</label>
+    </div>
+    <div class="count" id="f-count"></div>
+  </details>
+
+  <section>
+    <h3 id="top-title">Lowest traffic risk nearby</h3>
+    <ul class="school-list" id="top-list"></ul>
+    <button class="link-btn" id="top-more"></button>
+  </section>
+</aside>
+
+<section id="charts">
+  <div class="card-box">
+    <div class="card-head">
+      <div>
+        <h2>Are crashes involving young people going up or down?</h2>
+        <p class="takeaway" id="trend-takeaway"></p>
+      </div>
+      <div class="seg" role="group" aria-label="Trend view">
+        <button id="v-boro" aria-pressed="true">By borough</button>
+        <button id="v-city" aria-pressed="false">Citywide</button>
+      </div>
+    </div>
+    <div class="legend" id="trend-legend"></div>
+    <div class="chart-box"><canvas id="trendChart" aria-label="Line chart of under-18 crash victims per month"></canvas></div>
+    <p class="meta">People under 18 in crashes per month (3-month average), __TREND_RANGE__. Not adjusted for population.</p>
+  </div>
+  <div class="card-box">
+    <div class="card-head">
+      <div>
+        <h2>Safer streets and a cleaner cafeteria?</h2>
+        <p class="takeaway" id="quad-takeaway"></p>
+      </div>
+      <div class="seg" role="group" aria-label="Chart view">
+        <button id="v-quad" aria-pressed="true">Summary</button>
+        <button id="v-scatter" aria-pressed="false">Scatter plot</button>
+      </div>
+    </div>
+    <div id="quad-view">
+      <div class="quad-wrap">
+        <div class="y-axis"><span>Cleaner</span><span class="axis-name">Cafeteria &rarr;</span><span>More violations</span></div>
+        <div class="quad-grid" id="quad-grid"></div>
+        <div></div>
+        <div class="x-axis"><span>Riskier</span><span class="axis-name">Streets nearby &rarr;</span><span>Safer</span></div>
+      </div>
+      <div class="quad-list" id="quad-list"></div>
+    </div>
+    <div id="scatter-view" hidden>
+      <div class="chart-box" style="height:360px"><canvas id="scatterChart" aria-label="Scatter plot of traffic and food safety scores"></canvas></div>
+      <p class="meta">Each dot is a school. Click one to see it on the map.</p>
+    </div>
+  </div>
+</section>
+
+<section id="compare" class="card-box">
+  <div class="card-head">
+    <div>
+      <h2>Compare schools</h2>
+      <p class="sub">Pick up to __COMPARE_MAX__ schools to see them side by side.</p>
+    </div>
+    <div id="compare-search-wrap">
+      <input id="compare-search" placeholder="Search by name, number (e.g. is 30), borough or ZIP"
+        autocomplete="off" role="combobox" aria-expanded="false" aria-controls="compare-results">
+      <ul id="compare-results" role="listbox"></ul>
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="metrics" id="metrics"></div>
+  <details class="all" id="compare-all"><summary>Show all numbers</summary><div id="compare-table"></div></details>
+</section>
+<button id="compare-pill"></button>
+
+<section id="about" class="card-box">
+  <h2>How the ratings work</h2>
+  <div class="cols">
+    <div>
+      <h3>Traffic safety</h3>
+      <p>We count people under 18 hurt or involved in crashes within __RADIUS__ miles of each school (about a
+        5-minute walk), __CRASH_PERIOD__. Each person counts __W_INVOLVED__, an injury adds __W_INJURED__ and a
+        death adds __W_KILLED__. Crashes on school-day mornings (6:30-9:00) and afternoons (2:00-5:30) count
+        double, because that's when students are walking to and from school.</p>
+      <p>Schools are then compared with each other: "much safer than most" means the top 20% of schools. ZIP code
+        rates per 1,000 children (from the US Census) are shown for context.</p>
+    </div>
+    <div>
+      <h3>Cafeteria food safety</h3>
+      <p>From NYC Health Department inspections, __FOOD_PERIOD__. Each critical violation (like mice, food at
+        unsafe temperatures, or food not protected from contamination) counts __W_CRITICAL__, every other
+        violation counts __W_GENERAL__, divided by the number of inspections. Schools sharing a building share a
+        cafeteria.</p>
+      <h3>Street conditions</h3>
+      <p>311 complaints in the last 12 months within __RADIUS__ miles about broken signals and signs, street lights,
+        blocked crosswalks and sidewalks, speeding and damaged sidewalks. Shown for context; not part of the rating.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="page-footer">
+  <div>
+    <h4>Data sources</h4>
+    <ul>__SOURCES__</ul>
+    <p style="margin-top:6px">Address search by NYC Planning GeoSearch. Map tiles &copy; Esri, HERE, Garmin and OpenStreetMap contributors.</p>
+  </div>
+  <div>
+    <h4>About this project</h4>
+    <p>A CTP project by Brandon and Simon.</p>
+    <p>Ratings are estimates built from public records to help compare schools. They are not official ratings
+      from the NYC Department of Education or the Health Department.</p>
+  </div>
+</footer>

@@ -1,21 +1,25 @@
-"""Download the extra public datasets the map uses (no API keys needed) and save small filtered copies.
+"""Download extra public datasets (no API keys needed) and save small filtered copies.
 
-Raw downloads go to kraggle_data/ (git-ignored); the filtered CSVs in filtered_data/ are what
-school_safety_map.py reads, so teammates only need to run this when refreshing the data.
+Raw downloads go to kraggle_data/ (git-ignored); the filtered files in filtered_data/ are what the other
+scripts read, so teammates only need to run this when refreshing the data.
 """
 import io
+import json
 from pathlib import Path
 
 import pandas as pd
 import requests
 
-RAW_DIR = Path(__file__).parent / "kraggle_data"
-FILTERED_DIR = Path(__file__).parent / "filtered_data"
+ROOT = Path(__file__).resolve().parent.parent  # the project folder (this file is one level down)
+RAW_DIR = ROOT / "kraggle_data"
+FILTERED_DIR = ROOT / "filtered_data"
 SOCRATA = "https://data.cityofnewyork.us/resource"
 
 # US Census ACS 5-year table B09001 (population under 18), all geographies; we keep NYC ZIP codes
 ACS_URL = ("https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/"
            "5YRData/acsdt5y2022-b09001.dat")
+ZIP_AREAS_ID = "pri4-ifjk"  # Modified Zip Code Tabulation Areas (MODZCTA): ZIP code boundaries
+ZIP_AREA_TOLERANCE = 0.0002  # simplify outlines to about 20 m so the page stays small
 HS_2021_ID = "8b6c-7uty"  # 2021 DOE High School Directory: graduation, college and attendance rates
 SERVICE_311_ID = "erm2-nwe9"  # 311 Service Requests from 2020 to Present
 SERVICE_311_SINCE = "2025-11-01"  # last 12 months
@@ -85,12 +89,57 @@ def download_street_safety_311():
     print(f"311 street safety complaints: {len(out):,} -> filtered_data/street_safety_311.csv")
 
 
+def simplify(points, tolerance):
+    """Douglas-Peucker: drop points that sit within `tolerance` of the line between their neighbors."""
+    if len(points) < 3:
+        return points
+    (x1, y1), (x2, y2) = points[0], points[-1]
+    dx, dy = x2 - x1, y2 - y1
+    length = (dx * dx + dy * dy) ** 0.5 or 1e-12
+    far, far_i = 0.0, 0
+    for i in range(1, len(points) - 1):
+        d = abs(dy * points[i][0] - dx * points[i][1] + x2 * y1 - y2 * x1) / length
+        if d > far:
+            far, far_i = d, i
+    if far <= tolerance:
+        return [points[0], points[-1]]
+    return simplify(points[:far_i + 1], tolerance)[:-1] + simplify(points[far_i:], tolerance)
+
+
+def simplify_ring(ring):
+    """A ring starts and ends on the same point, so simplify its two halves separately."""
+    mid = len(ring) // 2
+    return simplify(ring[:mid + 1], ZIP_AREA_TOLERANCE)[:-1] + simplify(ring[mid:], ZIP_AREA_TOLERANCE)
+
+
+def download_zip_areas():
+    """ZIP code boundary shapes, simplified to keep the file small."""
+    raw = requests.get(f"{SOCRATA}/{ZIP_AREAS_ID}.geojson", params={"$limit": 500}, timeout=120).json()
+    features = []
+    for f in raw["features"]:
+        polygons = []
+        for polygon in f["geometry"]["coordinates"]:
+            rings = [[[round(x, 5), round(y, 5)] for x, y in simplify_ring(ring)] for ring in polygon]
+            rings = [r for r in rings if len(r) >= 4]  # a ring needs at least 3 corners plus the closing point
+            if rings:
+                polygons.append(rings)
+        props = f["properties"]
+        features.append({"type": "Feature",
+                         "properties": {"modzcta": props["modzcta"],
+                                        "zips": [z.strip() for z in props["zcta"].split(",")]},
+                         "geometry": {"type": "MultiPolygon", "coordinates": polygons}})
+    out = FILTERED_DIR / "nyc_zip_areas.geojson"
+    out.write_text(json.dumps({"type": "FeatureCollection", "features": features}, separators=(",", ":")))
+    print(f"ZIP code areas: {len(features)} -> {out} ({out.stat().st_size / 1e3:.0f} KB)")
+
+
 def main():
     RAW_DIR.mkdir(exist_ok=True)
     FILTERED_DIR.mkdir(exist_ok=True)
     download_under18_population()
     download_hs_outcomes()
     download_street_safety_311()
+    download_zip_areas()
 
 
 if __name__ == "__main__":

@@ -79,8 +79,9 @@ from scipy import stats
 
 
 # Read the CSV into a DataFrame, a table in memory with rows and named columns.
-# Relative path: starts from the folder you run the script in (the project folder)
-schoolDirectory = pd.read_csv("data/2021_DOE_Middle_School_Directory_20261107.csv")
+# The full path comes from cafeteria_check.py, so this works no matter which folder you run it from.
+from cafeteria_check import SCHOOL_DIRECTORY_FILE  # data/2021_DOE_Middle_School_Directory_20261107.csv
+schoolDirectory = pd.read_csv(SCHOOL_DIRECTORY_FILE)
 
 
 # ---------------------------------------------------------------------------
@@ -155,6 +156,14 @@ print(f"{schoolNameToFind} Survey Safety: {surveyedSafety}")
 print(f"{schoolNameToFind} ELA proficiency: {elaProficiencyScore}")
 print(f"{schoolNameToFind} Math proficiency: {mathProficiencyScore}")
 print(f"{schoolNameToFind} STEM letters: {stemLetters}")
+
+# Step 6: Check this school's cafeteria inspections (see cafeteria_check.py for the scoring rules).
+# cafeteriaPoints is out of 10 and is None if the cafeteria has no inspection on record.
+from cafeteria_check import checkCafeteria, CAFETERIA_MAX_POINTS
+cafeteriaReport = checkCafeteria(selectedSchoolRow)
+print(f"{schoolNameToFind} cafeteria violations in the past year: "
+      f"{cafeteriaReport['criticalPastYear']} critical, {cafeteriaReport['otherViolationsPastYear']} other")
+print(f"{schoolNameToFind} cafeteria points: {cafeteriaReport['cafeteriaPoints']} / {CAFETERIA_MAX_POINTS}")
 
 #------------------------------------------------------------------------
 #for safety we should just have percent of crashes by zipcode 

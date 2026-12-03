@@ -3,7 +3,8 @@ from pathlib import Path
 
 import kagglehub
 
-DATA_DIR = Path(__file__).parent / "kraggle_data"
+ROOT = Path(__file__).resolve().parent.parent  # the project folder (this file is one level down)
+DATA_DIR = ROOT / "kraggle_data"
 
 # "owner/dataset-name" slugs from the Kaggle URL: kaggle.com/datasets/<owner>/<dataset-name>
 DATASETS = [

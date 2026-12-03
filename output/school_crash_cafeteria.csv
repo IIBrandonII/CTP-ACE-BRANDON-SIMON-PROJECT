@@ -1,0 +1,475 @@
+schooldbn,name,borough,zip,zip_crashes,zip_pct_of_city_crashes,zip_pct_injured,zip_pct_of_children,cafeteria_hasInspectionOnRecord,cafeteria_inspectionsPastYear,cafeteria_criticalPastYear,cafeteria_otherViolationsPastYear,cafeteria_pestInspectionsPastYear,cafeteria_hadViolationPastYear,cafeteria_lastInspectionDate,cafeteria_latestCriticalIssue,cafeteria_cafeteriaPoints
+01M034,P.S. 034 Franklin D. Roosevelt,Manhattan,10009,84.0,0.22,22.7,2.95,True,1,0,1,0,True,"May 08, 2026",,9.0
+01M140,P.S. 140 Nathan Straus,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,0,3,0,True,"Oct 26, 2026",,7.0
+01M184,P.S. 184m Shuang Wen,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,1,4,1,True,"Jul 08, 2026","Jul 08, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+01M188,P.S. 188 The Island School,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,1,0,0,True,"Jul 10, 2026","Jul 10, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+01M332,University Neighborhood Middle School,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,0,2,0,True,"Sep 24, 2026",,8.0
+01M378,School for Global Leaders,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,0,0,0,False,"Jul 31, 2026",,10.0
+01M450,East Side Community School,Manhattan,10009,84.0,0.22,22.7,2.95,True,2,1,4,0,True,"Jul 13, 2026","Jul 13, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",3.0
+01M539,"New Explorations into Science, Technology & Math",Manhattan,10002,275.0,0.72,20.4,5.04,True,2,0,3,0,True,"Oct 16, 2026",,7.0
+01M839,Tompkins Square Middle School,Manhattan,10009,84.0,0.22,22.7,2.95,True,2,1,2,1,True,"Oct 19, 2026","Oct 19, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+02M104,J.H.S. 104 Simon Baruch,Manhattan,10010,63.0,0.17,24.6,3.13,True,2,0,3,0,True,"Jul 24, 2026",,7.0
+02M114,East Side Middle School,Manhattan,10128,71.0,0.19,7.2,3.07,True,2,0,0,0,False,"Jul 24, 2026",,10.0
+02M126,Manhattan Academy of Technology/Jacob Riis,Manhattan,10038,39.0,0.1,23.6,2.81,True,2,0,2,0,True,"Oct 26, 2026",,8.0
+02M131,Sun Yat Sen Middle School,Manhattan,10002,275.0,0.72,20.4,5.04,True,2,0,2,0,True,"Jul 31, 2026",,8.0
+02M167,J.H.S. 167 Robert F. Wagner,Manhattan,10021,52.0,0.14,16.9,1.84,True,2,0,2,0,True,"Oct 05, 2026",,8.0
+02M177,Yorkville East Middle School,Manhattan,10075,34.0,0.09,13.3,2.05,True,1,0,1,0,True,"Apr 24, 2026",,9.0
+02M217,P.S./I.S. 217 Roosevelt Island,Manhattan,10044,0.0,0.0,,,True,2,0,3,0,True,"Aug 17, 2026",,7.0
+02M225,Ella Baker School,Manhattan,10065,65.0,0.17,19.4,2.41,True,2,3,5,2,True,"Jul 27, 2026","Jul 27, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+02M255,M.S. 255 Salk School of Science,Manhattan,10003,69.0,0.18,32.1,2.02,True,1,0,1,0,True,"Jun 11, 2026",,9.0
+02M260,The Clinton School,Manhattan,10003,69.0,0.18,32.1,2.02,True,2,0,0,0,False,"Jul 10, 2026",,10.0
+25Q164,P.S. 164 Queens Valley,Queens,11367,188.0,0.49,28.3,3.52,True,2,0,2,0,True,"Jul 22, 2026",,8.0
+02M276,Battery Park City School,Manhattan,10280,3.0,0.01,66.7,0.29,True,2,1,2,1,True,"Jul 31, 2026","Jan 23, 2026: Live roaches in facility's food or non-food area.",3.0
+02M289,Hudson River Middle School,Manhattan,10282,4.0,0.01,50.0,0.22,True,2,1,4,1,True,"Aug 07, 2026","Jan 30, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+02M297,M.S. 297 (75 Morton),Manhattan,10014,59.0,0.15,21.5,4.28,True,2,2,3,2,True,"Jul 10, 2026","Jul 10, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+02M312,New York City Lab Middle School for Collaborative Studies,Manhattan,10011,84.0,0.22,33.3,2.5,True,2,0,1,0,True,"Jul 10, 2026",,9.0
+02M347,The 47 American Sign Language & English Lower School,Manhattan,10010,63.0,0.17,24.6,3.13,True,2,1,4,1,True,"Jul 29, 2026","Jan 14, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+02M397,Spruce Street School,Manhattan,10038,39.0,0.1,23.6,2.81,True,2,1,1,0,True,"Oct 26, 2026","Oct 26, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",6.0
+02M407,Institute for Collaborative Education,Manhattan,10003,69.0,0.18,32.1,2.02,True,2,1,3,0,True,"Jul 10, 2026","Jul 10, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",4.0
+02M408,Professional Performing Arts School,Manhattan,10036,125.0,0.33,24.3,9.96,True,1,0,2,0,True,"Mar 30, 2026",,8.0
+02M413,School of the Future Middle and High School,Manhattan,10010,63.0,0.17,24.6,3.13,True,0,0,0,0,False,"Nov 12, 2025",,10.0
+03M076,P.S. 076 A. Philip Randolph,Manhattan,10027,301.0,0.79,21.6,4.84,True,1,1,2,1,True,"Apr 27, 2026","Apr 27, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+02M422,Quest to Learn,Manhattan,10011,84.0,0.22,33.3,2.5,True,1,0,0,0,False,"Mar 25, 2026",,10.0
+02M442,"Ballet Tech, NYC Public School for Dance",Manhattan,10003,69.0,0.18,32.1,2.02,True,2,0,1,0,True,"Oct 23, 2026",,9.0
+02M896,Lower Manhattan Community Middle School,Manhattan,10004,19.0,0.05,8.9,,True,1,3,2,0,True,"Apr 17, 2026","Apr 17, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",0.0
+02M933,City Knoll Middle School,Manhattan,10001,96.0,0.25,17.8,6.87,False,0,0,0,0,False,,,
+03M054,J.H.S. 054 Booker T. Washington,Manhattan,10025,176.0,0.46,11.7,2.88,True,1,0,1,0,True,"Apr 14, 2026",,9.0
+03M149,P.S. 149 Sojourner Truth,Manhattan,10026,109.0,0.29,22.7,2.43,True,2,0,2,0,True,"Oct 05, 2026",,8.0
+03M180,P.S. 180 Hugo Newman,Manhattan,10027,301.0,0.79,21.6,4.84,True,2,0,1,0,True,"Jul 21, 2026",,9.0
+03M191,The Riverside School for Makers and Artists,Manhattan,10023,76.0,0.2,15.2,1.92,True,2,0,0,0,False,"Sep 23, 2026",,10.0
+03M243,M.S. 243 Center School,Manhattan,10024,108.0,0.28,17.0,2.13,True,2,0,3,0,True,"Oct 22, 2026",,7.0
+06M346,Community Health Academy of the Heights,Manhattan,10032,200.0,0.52,26.3,4.39,True,2,0,0,0,False,"Jul 21, 2026",,10.0
+03M245,M.S. M245 The Computer School,Manhattan,10024,108.0,0.28,17.0,2.13,True,2,0,3,0,True,"Oct 22, 2026",,7.0
+03M247,M.S. M247 Dual Language Middle School,Manhattan,10024,108.0,0.28,17.0,2.13,True,2,0,3,0,True,"Oct 22, 2026",,7.0
+03M250,M.S. 250 West Side Collaborative Middle School,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,2,0,True,"May 11, 2026","Dec 10, 2025: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+03M256,Lafayette Academy,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,1,1,True,"Jul 24, 2026","Jul 24, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+03M862,Mott Hall II,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,1,0,True,"May 21, 2026","May 21, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+03M258,Community Action School - MS 258,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,1,1,True,"Jul 24, 2026","Jul 24, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+03M291,West End Secondary School,Manhattan,10023,76.0,0.2,15.2,1.92,True,1,0,2,0,True,"Mar 24, 2026",,8.0
+03M333,P.S. 333 Manhattan School for Children,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,1,1,True,"Jul 24, 2026","Jul 24, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+03M334,The Anderson School,Manhattan,10024,108.0,0.28,17.0,2.13,True,2,0,3,0,True,"Oct 22, 2026",,7.0
+27Q297,Hawtree Creek Middle School,Queens,11420,297.0,0.78,38.9,4.98,True,3,4,6,2,True,"Aug 10, 2026","Aug 10, 2026: Live roaches in facility's food or non-food area.",0.0
+03M415,Wadleigh Secondary School for the Performing & Visual Arts,Manhattan,10026,109.0,0.29,22.7,2.43,True,2,0,0,0,False,"Oct 21, 2026",,10.0
+03M421,West Prep Academy,Manhattan,10025,176.0,0.46,11.7,2.88,True,2,1,0,0,True,"Jul 20, 2026","Feb 03, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",7.0
+03M859,Special Music School,Manhattan,10023,76.0,0.2,15.2,1.92,True,1,1,0,0,True,"Apr 15, 2026","Apr 15, 2026: Hot TCS food item not held at or above 140 °F.",7.0
+03M860,Frederick Douglass Academy II Secondary School,Manhattan,10026,109.0,0.29,22.7,2.43,True,2,0,0,0,False,"Oct 21, 2026",,10.0
+04M007,P.S. 007 Samuel Stern,Manhattan,10035,344.0,0.9,24.3,7.87,True,2,1,2,0,True,"Jul 15, 2026","Feb 06, 2026: Wiping cloths not stored clean and dry, or in a sanitizing solution, between uses.",5.0
+04M012,Tag Young Scholars,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,0,0,0,False,"Jul 24, 2026",,10.0
+04M057,James Weldon Johnson,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,1,4,0,True,"May 05, 2026","May 05, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",3.0
+04M072,The Lexington Academy,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,1,3,1,True,"Jul 07, 2026","Mar 09, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+09X313,I.S. 313 School of Leadership Development,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,3,0,True,"Jul 15, 2026","Mar 31, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",4.0
+04M096,P.S. 096 Joseph Lanzetta,Manhattan,10035,344.0,0.9,24.3,7.87,True,2,2,5,2,True,"Aug 07, 2026","Aug 07, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+04M108,P.S. 108 Assemblyman Angelo Del Toro Educational Complex,Manhattan,10029,418.0,1.1,22.9,5.38,True,4,2,8,0,True,"Jul 14, 2026","Jul 14, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+04M171,P.S. 171 Patrick Henry,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,1,6,0,True,"Oct 29, 2026","Oct 29, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",1.0
+04M206,P.S. 206 Jose Celso Barbosa,Manhattan,10035,344.0,0.9,24.3,7.87,True,1,0,0,0,False,"May 07, 2026",,10.0
+04M224,M.S. 224 Manhattan East School for Arts & Academics,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,0,0,0,False,"May 08, 2026",,10.0
+04M372,Esperanza Preparatory Academy,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,0,0,0,False,"Jul 24, 2026",,10.0
+04M377,Renaissance School of the Arts,Manhattan,10035,344.0,0.9,24.3,7.87,True,2,0,4,0,True,"May 19, 2026",,6.0
+04M610,Young Women's Leadership School,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,0,0,0,False,"Aug 03, 2026",,10.0
+04M825,Isaac Newton Middle School for Math & Science,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,1,3,1,True,"Jul 20, 2026","Jul 20, 2026: Live roaches in facility's food or non-food area.",2.0
+04M964,Central Park East II,Manhattan,10029,418.0,1.1,22.9,5.38,True,2,0,3,0,True,"Jul 14, 2026",,7.0
+05M046,P.S. 046 Arthur Tappan,,,0.0,0.0,,,False,0,0,0,0,False,,,
+05M123,P.S. 123 Mahalia Jackson,Manhattan,10030,124.0,0.32,30.5,3.63,True,1,2,2,1,True,"Feb 25, 2026","Feb 25, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+05M148,Eagle Academy for Young Men of Harlem,Manhattan,10030,124.0,0.32,30.5,3.63,True,2,1,1,0,True,"Jul 28, 2026","Jul 28, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",6.0
+05M161,P.S. 161 Pedro Albizu Campos,Manhattan,10027,301.0,0.79,21.6,4.84,True,2,0,3,0,True,"Jul 09, 2026",,7.0
+05M286,Urban Assembly Academy for Future Leaders,Manhattan,10027,301.0,0.79,21.6,4.84,True,2,1,4,0,True,"Jul 28, 2026","Mar 23, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",3.0
+32K554,All City Leadership Secondary School,Brooklyn,11237,208.0,0.54,25.1,4.36,True,2,0,1,0,True,"Jul 28, 2026",,9.0
+05M362,Columbia Secondary School,Manhattan,10027,301.0,0.79,21.6,4.84,True,1,0,1,0,True,"Mar 30, 2026",,9.0
+05M371,M.S. 371,Manhattan,10027,301.0,0.79,21.6,4.84,True,2,1,3,0,True,"May 15, 2026","May 15, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",4.0
+05M499,Frederick Douglass Academy,Manhattan,10039,129.0,0.34,32.2,3.21,False,0,0,0,0,False,,,
+05M514,New Design Middle School,Manhattan,10027,301.0,0.79,21.6,4.84,False,0,0,0,0,False,,,
+05M517,Teachers College Community School,Manhattan,10027,301.0,0.79,21.6,4.84,True,1,0,0,0,False,"May 12, 2026",,10.0
+05M670,Thurgood Marshall Academy for Learning and Social Change,Manhattan,10030,124.0,0.32,30.5,3.63,False,0,0,0,0,False,,,
+06M018,P.S. 018 Park Terrace,Manhattan,10034,145.0,0.38,23.5,3.12,False,0,0,0,0,False,,,
+06M052,Harold O. Levy School,Manhattan,10034,145.0,0.38,23.5,3.12,True,2,0,1,0,True,"Oct 30, 2026",,9.0
+06M143,J.H.S. 143 Eleanor Roosevelt,Manhattan,10033,211.0,0.55,22.4,3.71,True,2,0,2,0,True,"Oct 29, 2026",,8.0
+06M187,P.S./I.S. 187 Hudson Cliffs,Manhattan,10040,82.0,0.21,29.6,1.76,True,2,3,2,1,True,"Jul 16, 2026","Jul 16, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+06M209,Hamilton Grange Middle School,Manhattan,10031,148.0,0.39,26.5,2.83,True,2,2,4,2,True,"Sep 25, 2026","Sep 25, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+06M210,P.S./I.S. 210 - Twenty-first Century Academy for Community Leadership,Manhattan,10031,148.0,0.39,26.5,2.83,True,2,0,1,0,True,"Oct 06, 2026",,9.0
+06M223,The Mott Hall School,Manhattan,10027,301.0,0.79,21.6,4.84,True,1,0,2,0,True,"Mar 05, 2026",,8.0
+06M278,Paula Hedbavny School,Manhattan,10034,145.0,0.38,23.5,3.12,False,0,0,0,0,False,,,
+06M293,City College Academy of the Arts,Manhattan,10040,82.0,0.21,29.6,1.76,True,2,0,1,0,True,"Oct 30, 2026",,9.0
+06M311,Amistad Dual Language School,Manhattan,10034,145.0,0.38,23.5,3.12,True,2,0,0,0,False,"Sep 28, 2026",,10.0
+06M319,M.S. 319 - Maria Teresa,Manhattan,10032,200.0,0.52,26.3,4.39,True,2,0,2,0,True,"May 06, 2026",,8.0
+06M322,Middle School 322,Manhattan,10040,82.0,0.21,29.6,1.76,True,2,0,1,0,True,"Oct 30, 2026",,9.0
+06M324,M.S. 324 - Patria Mirabal,Manhattan,10032,200.0,0.52,26.3,4.39,True,2,0,2,0,True,"May 06, 2026",,8.0
+06M328,Community Math & Science Prep,Manhattan,10032,200.0,0.52,26.3,4.39,True,1,1,1,0,True,"May 06, 2026","May 06, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+06M348,Washington Heights Expeditionary Learning School,Manhattan,10033,211.0,0.55,22.4,3.71,True,2,0,2,0,True,"Oct 29, 2026",,8.0
+06M349,Harbor Heights,Manhattan,10033,211.0,0.55,22.4,3.71,True,2,2,2,1,True,"Aug 07, 2026","Aug 07, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+06M366,Washington Heights Academy,Manhattan,10034,145.0,0.38,23.5,3.12,True,2,2,2,1,True,"Jul 22, 2026","Jul 22, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+06M528,I.S. 528 Bea Fuller Rodgers School,Manhattan,10033,211.0,0.55,22.4,3.71,True,2,0,0,0,False,"Jul 17, 2026",,10.0
+07X005,P.S. 5 Port Morris,Bronx,10455,278.0,0.73,31.8,4.03,True,2,0,1,0,True,"Aug 03, 2026",,9.0
+07X029,P.S./M.S. 029 Melrose School,Bronx,10451,446.0,1.17,25.3,7.63,True,1,0,2,0,True,"Oct 05, 2026",,8.0
+07X031,P.S./M.S. 031 The William Lloyd Garrison,Bronx,10451,446.0,1.17,25.3,7.63,True,2,0,1,0,True,"Jul 10, 2026",,9.0
+07X151,J.H.S. 151 Lou Gehrig,Bronx,10451,446.0,1.17,25.3,7.63,True,2,0,1,0,True,"Jul 10, 2026",,9.0
+07X221,South Bronx Preparatory: A College Board School,Bronx,10454,295.0,0.77,24.6,4.66,True,1,0,0,0,False,"Jun 12, 2026",,10.0
+07X223,The Laboratory School of Finance and Technology: X223,Bronx,10454,295.0,0.77,24.6,4.66,True,1,0,0,0,False,"Jun 12, 2026",,10.0
+07X224,Science School for Exploration and Discovery,Bronx,10454,295.0,0.77,24.6,4.66,True,2,1,3,1,True,"May 12, 2026","Mar 02, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+07X296,South Bronx Academy for Applied Media,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,5,0,True,"May 28, 2026",,5.0
+07X298,Academy of Public Relations,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,5,0,True,"May 28, 2026",,5.0
+07X343,Academy of Applied Mathematics and Technology,Bronx,10454,295.0,0.77,24.6,4.66,True,2,1,3,1,True,"May 12, 2026","Mar 02, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+07X500,Hostos-Lincoln Academy of Science,Bronx,10455,278.0,0.73,31.8,4.03,False,0,0,0,0,False,,,
+07X551,The Urban Assembly Bronx Academy of Letters,Bronx,10451,446.0,1.17,25.3,7.63,True,2,1,2,0,True,"Sep 28, 2026","Feb 04, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+07X584,I.S. 584,Bronx,10455,278.0,0.73,31.8,4.03,False,0,0,0,0,False,,,
+08X071,P.S. 071 Rose E. Scala,Bronx,10461,287.0,0.75,30.6,4.27,True,1,1,1,1,True,"Mar 30, 2026","Mar 30, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+08X101,M.S. X101 Edward R. Byrne,Bronx,10465,268.0,0.7,32.8,4.09,True,2,0,0,0,False,"Jul 27, 2026",,10.0
+08X123,J.H.S. 123 James M. Kieran,Bronx,10472,383.0,1.0,24.6,3.94,True,2,1,0,0,True,"Jul 30, 2026","Jul 30, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+08X131,J.H.S. 131 Albert Einstein,Bronx,10473,252.0,0.66,27.2,3.24,True,1,0,0,0,False,"May 29, 2026",,10.0
+08X269,Bronx Studio School for Writers and Artists,Bronx,10459,362.0,0.95,17.1,5.92,True,2,0,0,0,False,"Jul 22, 2026",,10.0
+08X301,M.S. 301 Paul L. Dunbar,Bronx,10456,375.0,0.98,25.5,3.42,True,2,1,2,1,True,"Aug 03, 2026","Feb 09, 2026: Live roaches in facility's food or non-food area.",3.0
+08X302,M.S. 302 Luisa Dessus Cruz,Bronx,10455,278.0,0.73,31.8,4.03,True,2,0,2,0,True,"Oct 30, 2026",,8.0
+08X337,The School for Inquiry and Social Justice,Bronx,10472,383.0,1.0,24.6,3.94,True,2,1,0,0,True,"Jul 30, 2026","Jul 30, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+08X367,"Archimedes Academy for Math, Science and Technology Applications",Bronx,10473,252.0,0.66,27.2,3.24,True,2,0,3,0,True,"Aug 04, 2026",,7.0
+08X371,Urban Institute of Mathematics,Bronx,10465,268.0,0.7,32.8,4.09,True,2,2,1,1,True,"Aug 14, 2026","Aug 14, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",1.0
+08X375,The Bronx Mathematics Preparatory School,Bronx,10473,252.0,0.66,27.2,3.24,True,2,0,3,0,True,"Aug 04, 2026",,7.0
+08X376,Antonia Pantoja Preparatory Academy: A College Board School,Bronx,10473,252.0,0.66,27.2,3.24,True,2,2,2,2,True,"Jul 22, 2026","Jul 22, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+08X424,The Hunts Point School,Bronx,10474,118.0,0.31,19.6,7.16,True,2,0,2,0,True,"Oct 09, 2026",,8.0
+08X448,Soundview Academy for Culture and Scholarship,Bronx,10473,252.0,0.66,27.2,3.24,True,1,0,0,0,False,"May 29, 2026",,10.0
+08X467,Mott Hall Community School,Bronx,10465,268.0,0.7,32.8,4.09,True,2,2,1,1,True,"Aug 14, 2026","Aug 14, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",1.0
+08X562,Blueprint Middle School,Bronx,10472,383.0,1.0,24.6,3.94,True,2,2,3,2,True,"Jun 11, 2026","Jun 11, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+09X004,P.S./M.S. 004 Crotona Park West,Bronx,10457,503.0,1.32,22.6,4.7,True,1,0,1,0,True,"Apr 28, 2026",,9.0
+09X022,J.H.S. 022 Jordan L. Mott,Bronx,10456,375.0,0.98,25.5,3.42,True,2,2,1,1,True,"May 05, 2026","May 05, 2026: Live roaches in facility's food or non-food area.",1.0
+09X117,I.S. 117 Joseph H. Wade,Bronx,10453,356.0,0.93,23.7,3.19,True,2,1,1,0,True,"Aug 18, 2026","Aug 18, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",6.0
+09X128,Mott Hall III,Bronx,10456,375.0,0.98,25.5,3.42,True,2,2,2,0,True,"May 28, 2026","May 28, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",2.0
+09X215,Kappa,Bronx,10456,375.0,0.98,25.5,3.42,True,1,0,1,0,True,"Feb 09, 2026",,9.0
+09X218,P.S./I.S. 218 Rafael Hernandez Dual Language Magnet School,Bronx,10452,372.0,0.97,24.1,3.35,True,3,3,4,1,True,"Sep 23, 2026","Aug 12, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",0.0
+09X219,I.S. 219 New Venture School,Bronx,10456,375.0,0.98,25.5,3.42,True,1,0,1,0,True,"Feb 09, 2026",,9.0
+09X229,I.S. 229 Roland Patterson,Bronx,10453,356.0,0.93,23.7,3.19,True,2,0,1,0,True,"Jun 11, 2026",,9.0
+09X231,Eagle Academy for Young Men,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,3,1,True,"Oct 13, 2026","Feb 12, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+09X232,I.S. 232,Bronx,10453,356.0,0.93,23.7,3.19,True,4,1,3,0,True,"Aug 18, 2026","Aug 18, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",4.0
+09X241,The Urban Assembly School for Applied Math and Science,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,2,0,True,"Aug 19, 2026","Aug 19, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",5.0
+09X303,I.S. X303 Leadership & Community Service,Bronx,10453,356.0,0.93,23.7,3.19,True,4,1,3,0,True,"Aug 18, 2026","Aug 18, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",4.0
+09X323,Bronx Writing Academy,Bronx,10456,375.0,0.98,25.5,3.42,True,2,2,1,1,True,"May 05, 2026","May 05, 2026: Live roaches in facility's food or non-food area.",1.0
+09X324,Bronx Early College Academy for Teaching & Learning,Bronx,10456,375.0,0.98,25.5,3.42,True,2,1,1,0,True,"Jul 16, 2026","Feb 04, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",6.0
+09X327,Comprehensive Model School Project M.S. 327,Bronx,10452,372.0,0.97,24.1,3.35,True,3,1,1,0,True,"Aug 04, 2026","Aug 04, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",6.0
+09X328,New Millennium Bronx Academy of the Arts,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,2,0,True,"Jul 14, 2026",,8.0
+09X339,I.S. 339,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,3,0,True,"Jul 15, 2026","Mar 31, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",4.0
+09X361,The Highbridge Green School,Bronx,10452,372.0,0.97,24.1,3.35,True,2,2,2,0,True,"Jun 03, 2026","Dec 08, 2025: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",2.0
+09X413,Bronx School for Medical Science,Bronx,10457,503.0,1.32,22.6,4.7,True,2,2,1,0,True,"Jul 17, 2026","Jan 28, 2026: Hot TCS food item not held at or above 140 °F.",3.0
+09X454,Science and Technology Academy: A Mott Hall School,Bronx,10456,375.0,0.98,25.5,3.42,True,2,1,1,0,True,"Jul 16, 2026","Feb 04, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",6.0
+09X505,"Bronx School for Law, Government and Justice",Bronx,10451,446.0,1.17,25.3,7.63,True,1,0,0,0,False,"May 14, 2026",,10.0
+09X568,Young Women's Leadership School of the Bronx,Bronx,10453,356.0,0.93,23.7,3.19,True,2,1,1,0,True,"Aug 18, 2026","Aug 18, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",6.0
+09X593,South Bronx International Middle School,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,2,0,True,"Jul 14, 2026",,8.0
+09X594,New Pathways Academy,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,2,0,True,"Jul 14, 2026",,8.0
+10X003,P.S. 3 Raul Julia Micro Society,Bronx,10457,503.0,1.32,22.6,4.7,True,2,0,0,0,False,"Aug 05, 2026",,10.0
+10X015,P.S. X015 Institute for Environmental Learning,Bronx,10453,356.0,0.93,23.7,3.19,True,2,1,1,1,True,"Aug 04, 2026","Aug 04, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+10X020,"PS/MS 20 P.O.George J. Werdann, III",Bronx,10467,473.0,1.24,29.9,3.65,True,2,0,2,0,True,"Aug 06, 2026",,8.0
+10X037,P.S. X037 - Multiple Intelligence School,Bronx,10463,275.0,0.72,24.9,3.18,True,2,0,0,0,False,"Oct 22, 2026",,10.0
+10X045,Thomas C. Giordano Middle School 45,Bronx,10458,379.0,0.99,23.8,3.38,True,2,0,2,0,True,"Jul 14, 2026",,8.0
+10X080,J.H.S. 080 The Mosholu Parkway,Bronx,10467,473.0,1.24,29.9,3.65,False,0,0,0,0,False,,,
+10X086,P.S. 086 Kingsbridge Heights,Bronx,10468,344.0,0.9,32.6,2.58,True,1,1,1,0,True,"Jul 09, 2026","Jul 09, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+10X095,P.S. 095 Sheila Mencher,Bronx,10463,275.0,0.72,24.9,3.18,True,2,2,2,1,True,"Sep 30, 2026","Sep 30, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+10X118,J.H.S. 118 William W. Niles,Bronx,10457,503.0,1.32,22.6,4.7,True,1,1,1,0,True,"May 18, 2026","May 18, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+10X141,Riverdale / Kingsbridge Academy,Bronx,10463,275.0,0.72,24.9,3.18,True,3,2,0,0,True,"Jul 31, 2026","Jul 31, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",4.0
+10X206,I.S. 206 Ann Mersereau,Bronx,10468,344.0,0.9,32.6,2.58,True,2,0,1,0,True,"Oct 06, 2026",,9.0
+10X225,Theatre Arts Production Company School,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,2,0,True,"Aug 04, 2026","Aug 04, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+10X228,Jonas Bronck Academy,Bronx,10458,379.0,0.99,23.8,3.38,True,1,0,2,0,True,"Mar 26, 2026",,8.0
+10X243,West Bronx Academy for the Future,Bronx,10458,379.0,0.99,23.8,3.38,True,2,1,1,0,True,"Jul 21, 2026","Jul 21, 2026: Hot TCS food item not held at or above 140 °F.",6.0
+10X244,The New School for Leadership and Journalism,Bronx,10463,275.0,0.72,24.9,3.18,True,2,0,0,0,False,"Jul 23, 2026",,10.0
+10X254,I.S. 254,Bronx,10458,379.0,0.99,23.8,3.38,True,2,0,4,0,True,"Aug 05, 2026",,6.0
+10X279,"P.S. 279 Captain Manuel Rivera, Jr.",Bronx,10453,356.0,0.93,23.7,3.19,True,2,0,0,0,False,"Oct 28, 2026",,10.0
+10X280,P.S./M.S. 280 Mosholu Parkway,Bronx,10467,473.0,1.24,29.9,3.65,False,0,0,0,0,False,,,
+10X308,Bronx Dance Academy School,Bronx,10467,473.0,1.24,29.9,3.65,True,1,0,0,0,False,"Mar 10, 2026",,10.0
+10X315,P.S. 315 Lab School,Bronx,10468,344.0,0.9,32.6,2.58,True,1,0,1,0,True,"Jun 18, 2026",,9.0
+10X331,The Bronx School of Young Leaders,Bronx,10453,356.0,0.93,23.7,3.19,True,2,0,1,0,True,"Aug 13, 2026",,9.0
+10X342,International School for Liberal Arts,Bronx,10468,344.0,0.9,32.6,2.58,True,2,0,0,0,False,"Aug 03, 2026",,10.0
+10X363,Academy For Personal Leadership And Excellence,Bronx,10468,344.0,0.9,32.6,2.58,True,1,0,1,0,True,"Apr 29, 2026",,9.0
+10X368,In-Tech Academy,Bronx,10463,275.0,0.72,24.9,3.18,True,2,0,0,0,False,"Jul 31, 2026",,10.0
+10X390,M.S. 390,Bronx,10453,356.0,0.93,23.7,3.19,True,3,3,3,1,True,"Sep 29, 2026","Jan 22, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",0.0
+10X391,The Angelo Patri Middle School,Bronx,10457,503.0,1.32,22.6,4.7,True,2,1,2,0,True,"Aug 04, 2026","Aug 04, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+10X447,Creston Academy,Bronx,10453,356.0,0.93,23.7,3.19,False,0,0,0,0,False,,,
+11X019,P.S. 019 Judith K. Weiss,Bronx,10470,87.0,0.23,37.3,4.8,True,2,1,3,1,True,"Jul 31, 2026","May 22, 2026: Live roaches in facility's food or non-food area.",2.0
+11X083,P.S./M.S. 083 Donald Hertz,Bronx,10462,330.0,0.86,26.9,3.37,True,1,1,0,0,True,"Oct 09, 2026","Oct 09, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",7.0
+11X089,P.S. /M.S. 089 Bronx,Bronx,10469,317.0,0.83,35.9,3.16,True,2,0,1,0,True,"Jul 21, 2026",,9.0
+11X127,J.H.S. 127 The Castle Hill,Bronx,10462,330.0,0.86,26.9,3.37,True,2,0,2,0,True,"Jul 30, 2026",,8.0
+11X144,J.H.S. 144 Michelangelo,Bronx,10469,317.0,0.83,35.9,3.16,True,2,1,2,1,True,"Aug 05, 2026","Aug 05, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+11X175,P.S./M.S. 175 City Island,Bronx,10464,45.0,0.12,30.7,,True,2,0,2,0,True,"Aug 11, 2026",,8.0
+11X180,M.S. 180 Dr. Daniel Hale Williams,Bronx,10475,204.0,0.53,21.8,5.36,True,1,1,1,0,True,"Aug 06, 2026","Aug 06, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+11X181,I.S. 181 Pablo Casals,Bronx,10475,204.0,0.53,21.8,5.36,True,1,1,2,1,True,"Jul 09, 2026","Jul 09, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+11X194,P.S./M.S. 194,Bronx,10462,330.0,0.86,26.9,3.37,True,2,1,0,0,True,"Aug 11, 2026","Aug 11, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",7.0
+11X287,North Bronx School of Empowerment,Bronx,10467,473.0,1.24,29.9,3.65,True,2,1,2,1,True,"Jul 20, 2026","Jan 28, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+11X326,Bronx Green Middle School,Bronx,10467,473.0,1.24,29.9,3.65,True,2,0,0,0,False,"Jul 20, 2026",,10.0
+11X355,Bronx Alliance Middle School,Bronx,10466,278.0,0.73,33.3,2.88,True,2,3,2,1,True,"Jun 26, 2026","Jun 26, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+11X370,Leaders of Tomorrow,Bronx,10467,473.0,1.24,29.9,3.65,True,2,1,2,1,True,"Jul 20, 2026","Jan 28, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+11X462,Cornerstone Academy for Social Action Middle School,Bronx,10475,204.0,0.53,21.8,5.36,True,2,0,1,0,True,"Aug 06, 2026",,9.0
+11X468,Pelham Academy of Academics and Community Engagement,Bronx,10467,473.0,1.24,29.9,3.65,True,2,0,0,0,False,"Jul 20, 2026",,10.0
+11X498,P.S./M.S. 11X498 - VAN NEST ACADEMY,Bronx,10462,330.0,0.86,26.9,3.37,True,2,0,1,0,True,"Oct 28, 2026",,9.0
+11X529,One World Middle School at Edenwald,Bronx,10466,278.0,0.73,33.3,2.88,True,2,3,2,1,True,"Jun 26, 2026","Jun 26, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+11X532,Baychester Middle School,Bronx,10466,278.0,0.73,33.3,2.88,True,2,3,2,1,True,"Jun 26, 2026","Jun 26, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+11X556,Bronx Park Middle School,Bronx,10467,473.0,1.24,29.9,3.65,True,2,0,0,0,False,"Jul 20, 2026",,10.0
+11X566,Pelham Gardens Middle School,Bronx,10469,317.0,0.83,35.9,3.16,True,2,1,2,1,True,"Aug 05, 2026","Aug 05, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+12X098,J.H.S. 098 Herman Ridder,Bronx,10460,438.0,1.15,26.0,5.35,True,2,1,0,0,True,"Jun 12, 2026","Jun 12, 2026: Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",7.0
+12X129,M.S. 129 Academy for Independent Learning and Leadership,Bronx,10460,438.0,1.15,26.0,5.35,True,2,0,1,0,True,"Jul 15, 2026",,9.0
+12X190,E.S.M.T- I.S. 190,Bronx,10460,438.0,1.15,26.0,5.35,True,2,1,3,0,True,"May 21, 2026","Jan 13, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",4.0
+12X211,P.S. 211,Bronx,10457,503.0,1.32,22.6,4.7,True,1,0,0,0,False,"Aug 03, 2026",,10.0
+12X214,P.S. 214,Bronx,10460,438.0,1.15,26.0,5.35,True,2,1,2,0,True,"Jul 28, 2026","Jan 30, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+12X217,School of Performing Arts,Bronx,10459,362.0,0.95,17.1,5.92,True,2,0,3,0,True,"Aug 05, 2026",,7.0
+12X242,Mott Hall V,Bronx,10472,383.0,1.0,24.6,3.94,True,1,0,1,0,True,"Feb 05, 2026",,9.0
+12X318,"I.S. X318 Math, Science & Technology Through Arts",Bronx,10457,503.0,1.32,22.6,4.7,True,1,0,0,0,False,"Aug 03, 2026",,10.0
+12X267,Bronx Latin,Bronx,10456,375.0,0.98,25.5,3.42,True,2,0,1,0,True,"Jul 10, 2026",,9.0
+12X271,East Bronx Academy for the Future,Bronx,10460,438.0,1.15,26.0,5.35,True,2,0,0,0,False,"Jul 15, 2026",,10.0
+12X273,Frederick Douglass Academy V. Middle School,Bronx,10457,503.0,1.32,22.6,4.7,True,2,0,1,0,True,"Jun 03, 2026",,9.0
+12X286,Fannie Lou Hamer Middle School,Bronx,10460,438.0,1.15,26.0,5.35,True,3,1,0,0,True,"Aug 13, 2026","Jan 20, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+12X316,Kappa III,Bronx,10460,438.0,1.15,26.0,5.35,True,2,0,1,0,True,"Jul 15, 2026",,9.0
+12X341,Accion Academy,Bronx,10459,362.0,0.95,17.1,5.92,True,2,0,3,0,True,"Aug 05, 2026",,7.0
+12X383,Emolior Academy,Bronx,10460,438.0,1.15,26.0,5.35,True,2,1,2,0,True,"Jul 28, 2026","Jan 30, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+13K113,M.S. 113 Ronald Edmonds Learning Center,Brooklyn,11205,223.0,0.58,24.8,2.82,True,1,1,1,1,True,"Jul 21, 2026","Jul 21, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+13K265,Dr. Susan S. McKinney Secondary School of the Arts,Brooklyn,11205,223.0,0.58,24.8,2.82,True,2,0,0,0,False,"Jul 21, 2026",,10.0
+13K266,M.S. 266 - Park Place Community Middle School,Brooklyn,11217,229.0,0.6,16.0,5.77,True,2,1,4,1,True,"Sep 25, 2026","Sep 25, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+13K301,Satellite East Middle School,Brooklyn,11216,239.0,0.63,22.1,4.44,True,2,0,5,0,True,"Oct 21, 2026",,5.0
+13K313,Dock Street School for STEAM Studies,Brooklyn,11201,340.0,0.89,17.3,5.26,True,2,0,0,0,False,"May 29, 2026",,10.0
+13K351,The Urban Assembly Unison School,Brooklyn,11238,244.0,0.64,24.2,4.79,True,3,2,7,1,True,"Sep 23, 2026","Jul 16, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+13K492,Academy of Arts and Letters,Brooklyn,11205,223.0,0.58,24.8,2.82,True,2,2,6,0,True,"Oct 02, 2026","Mar 26, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+13K527,Urban Assembly Institute of Math and Science for Young Women,Brooklyn,11201,340.0,0.89,17.3,5.26,True,2,0,2,0,True,"Jul 17, 2026",,8.0
+13K691,Fort Greene Preparatory Academy,Brooklyn,11205,223.0,0.58,24.8,2.82,True,1,0,0,0,False,"Jul 21, 2026",,10.0
+13K915,MS 915,Brooklyn,11201,340.0,0.89,17.3,5.26,True,2,0,2,0,True,"Jul 20, 2026",,8.0
+14K050,J.H.S. 050 John D. Wells,Brooklyn,11211,240.0,0.63,29.8,2.7,True,2,0,1,0,True,"Jul 08, 2026",,9.0
+14K071,Juan Morel Campos Secondary School,Brooklyn,11206,348.0,0.91,28.9,2.43,True,2,2,3,2,True,"Jul 14, 2026","Jul 14, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+14K084,P.S. 084 Jose De Diego,Brooklyn,11249,117.0,0.31,33.3,1.51,True,1,1,3,1,True,"Oct 14, 2026","Oct 14, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+14K126,John Ericsson Middle School 126,Brooklyn,11222,121.0,0.32,28.3,3.67,True,2,1,3,1,True,"Jul 27, 2026","May 20, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+14K157,P.S./I.S. 157 The Benjamin Franklin Health & Science Academy,Brooklyn,11205,223.0,0.58,24.8,2.82,True,2,0,1,0,True,"Oct 21, 2026",,9.0
+14K318,I.S. 318 Eugenio Maria De Hostos,Brooklyn,11206,348.0,0.91,28.9,2.43,True,2,0,1,0,True,"Aug 06, 2026",,9.0
+14K577,Conselyea Preparatory School,Brooklyn,11211,240.0,0.63,29.8,2.7,True,2,0,2,0,True,"Oct 13, 2026",,8.0
+14K582,M.S. 582,Brooklyn,11206,348.0,0.91,28.9,2.43,True,2,0,2,0,True,"Jun 01, 2026",,8.0
+14K586,Lyons Community School,Brooklyn,11206,348.0,0.91,28.9,2.43,True,2,0,1,0,True,"Sep 22, 2026",,9.0
+14K614,Young Women's Leadership School of Brooklyn,Brooklyn,11206,348.0,0.91,28.9,2.43,True,2,1,2,0,True,"Sep 30, 2026","Mar 03, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+15K051,M.S. 51 William Alexander,Brooklyn,11215,254.0,0.67,23.9,2.31,True,2,3,4,1,True,"Oct 20, 2026","Oct 20, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+15K088,J.H.S. 088 Peter Rouget,Brooklyn,11215,254.0,0.67,23.9,2.31,True,3,3,5,2,True,"Aug 04, 2026","Jul 15, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+15K136,I.S. 136 Charles O. Dewey,Brooklyn,11232,203.0,0.53,29.8,6.16,True,2,2,4,2,True,"Jul 16, 2026","Jul 16, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+15K442,M.S. 442 School for Innovation,Brooklyn,11215,254.0,0.67,23.9,2.31,True,1,0,0,0,False,"Oct 06, 2026",,10.0
+15K443,New Voices School of Academic & Creative Arts,Brooklyn,11215,254.0,0.67,23.9,2.31,True,1,2,3,1,True,"May 22, 2026","May 22, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+15K447,The Math & Science Exploratory School,Brooklyn,11217,229.0,0.6,16.0,5.77,True,1,0,0,0,False,"Feb 06, 2026",,10.0
+15K448,Brooklyn Collaborative Studies,Brooklyn,11231,204.0,0.53,22.7,3.82,True,2,0,1,0,True,"Jul 29, 2026",,9.0
+15K464,Park Slope Collegiate,Brooklyn,11215,254.0,0.67,23.9,2.31,True,2,1,2,0,True,"Jul 15, 2026","Jul 15, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+15K497,The Boerum Hill School for International Studies,Brooklyn,11201,340.0,0.89,17.3,5.26,True,2,1,2,1,True,"Jul 09, 2026","Jan 15, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+15K821,Sunset Park Prep,Brooklyn,11232,203.0,0.53,29.8,6.16,True,2,2,4,2,True,"Jul 16, 2026","Jul 16, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+15K839,M.S. 839,Brooklyn,11218,311.0,0.81,34.7,2.63,True,2,0,0,0,False,"Jul 23, 2026",,10.0
+16K035,M.S. 035 Stephen Decatur,Brooklyn,11233,395.0,1.03,28.0,3.85,True,2,1,1,1,True,"Jul 17, 2026","Jan 15, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+16K057,J.H.S. 057 Whitelaw Reid Academy of Arts and Business,Brooklyn,11221,352.0,0.92,27.3,4.04,True,2,0,3,0,True,"Oct 02, 2026",,7.0
+16K267,"M.S. 267 Math, Science & Technology",Brooklyn,11221,352.0,0.92,27.3,4.04,True,2,2,3,2,True,"Jul 23, 2026","Jul 23, 2026: Live roaches in facility's food or non-food area.",0.0
+16K308,P.S. 308 Clara Cardwell,Brooklyn,11221,352.0,0.92,27.3,4.04,True,2,0,2,0,True,"Jul 23, 2026",,8.0
+16K681,Madiba Prep Middle School,Brooklyn,11221,352.0,0.92,27.3,4.04,True,2,0,2,0,True,"Aug 06, 2026",,8.0
+16K898,The Brooklyn Green School,Brooklyn,11213,481.0,1.26,21.4,6.78,True,2,0,1,0,True,"Jul 30, 2026",,9.0
+17K002,Parkside Preparatory Academy,Brooklyn,11226,368.0,0.96,34.1,3.15,True,2,3,3,2,True,"Jul 09, 2026","Jul 09, 2026: Evidence of rats or live rats in establishment's food or non-food areas.",0.0
+17K061,M.S. 061 Dr. Gladstone H. Atwell,Brooklyn,11225,217.0,0.57,27.2,3.9,True,2,0,1,0,True,"Jul 14, 2026",,9.0
+17K138,P.S. 138 Brooklyn,Brooklyn,11216,239.0,0.63,22.1,4.44,True,2,0,2,0,True,"Jul 22, 2026",,8.0
+17K181,P.S. 181 Brooklyn,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,2,2,1,True,"Jul 14, 2026","Jul 14, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+17K189,P.S. 189 The Bilingual Center,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,1,5,1,True,"Jul 14, 2026","Jan 28, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+17K246,M.S. 246 Walt Whitman,Brooklyn,11226,368.0,0.96,34.1,3.15,True,2,0,2,0,True,"Oct 05, 2026",,8.0
+17K340,I.S. 340,Brooklyn,11238,244.0,0.64,24.2,4.79,True,2,0,4,0,True,"Jun 25, 2026",,6.0
+17K352,Ebbets Field Middle School,Brooklyn,11225,217.0,0.57,27.2,3.9,True,1,0,2,0,True,"May 01, 2026",,8.0
+17K353,Elijah Stroud Middle School,Brooklyn,11238,244.0,0.64,24.2,4.79,True,2,0,5,0,True,"Jul 31, 2026",,5.0
+17K354,The School of Integrated Learning,Brooklyn,11213,481.0,1.26,21.4,6.78,True,2,2,6,1,True,"Sep 24, 2026","Sep 24, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+18K366,The Science And Medicine Middle School,Brooklyn,11236,606.0,1.59,38.8,4.37,True,2,0,1,0,True,"Jul 13, 2026",,9.0
+17K382,Academy for College Preparation and Career Exploration: A College Board School,Brooklyn,11226,368.0,0.96,34.1,3.15,True,1,0,1,0,True,"Jul 14, 2026",,9.0
+17K394,M.S. K394,Brooklyn,11213,481.0,1.26,21.4,6.78,True,2,0,1,0,True,"May 28, 2026",,9.0
+17K484,Ronald Edmonds Learning Center II,Brooklyn,11233,395.0,1.03,28.0,3.85,True,2,1,2,1,True,"Jul 17, 2026","Jul 17, 2026: Live roaches in facility's food or non-food area.",3.0
+17K543,"Science, Technology and Research Early College High School at Erasmus",Brooklyn,11226,368.0,0.96,34.1,3.15,True,1,0,1,0,True,"Jul 14, 2026",,9.0
+17K590,Medgar Evers College Preparatory School,Brooklyn,11225,217.0,0.57,27.2,3.9,True,2,0,0,0,False,"Jul 07, 2026",,10.0
+17K722,New Heights Middle School,Brooklyn,11203,497.0,1.3,30.7,5.92,True,1,1,2,0,True,"May 06, 2026","May 06, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",5.0
+18K066,P.S. 66,Brooklyn,11236,606.0,1.59,38.8,4.37,True,2,0,0,0,False,"Jul 23, 2026",,10.0
+18K068,I.S. 068 Isaac Bildersee,Brooklyn,11236,606.0,1.59,38.8,4.37,True,1,0,2,0,True,"May 01, 2026",,8.0
+18K211,I.S. 211 John Wilson,Brooklyn,11236,606.0,1.59,38.8,4.37,True,2,0,1,0,True,"Jun 02, 2026",,9.0
+18K235,The Lenox Academy,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,1,2,1,True,"May 14, 2026","Dec 08, 2025: Live roaches in facility's food or non-food area.",3.0
+18K285,I.S. 285 Meyer Levin,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,0,1,0,True,"Jul 21, 2026",,9.0
+18K581,East Flatbush Community Research School,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,1,3,1,True,"Jul 16, 2026","Jul 16, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+18K588,Middle School for Art and Philosophy,Brooklyn,11212,569.0,1.49,33.0,5.04,True,1,1,1,1,True,"Jun 15, 2026","Jun 15, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+18K763,Brooklyn Science and Engineering Academy,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,1,2,1,True,"Jul 16, 2026","Jan 21, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+19K089,P.S. 089 Cypress Hills,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,0,2,0,True,"Jul 21, 2026",,8.0
+19K760,Highland Park Community School,Brooklyn,11208,581.0,1.52,29.8,3.56,True,3,1,2,0,True,"Jul 07, 2026","Dec 02, 2025: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+19K171,I.S. 171 Abraham Lincoln,Brooklyn,11208,581.0,1.52,29.8,3.56,True,3,1,2,0,True,"Jul 07, 2026","Dec 02, 2025: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+19K218,J.H.S. 218 James P. Sinnott,Brooklyn,11208,581.0,1.52,29.8,3.56,True,2,1,2,0,True,"Sep 23, 2026","Sep 23, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+19K292,J.H.S. 292 Margaret S. Douglas,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,1,3,0,True,"Jul 13, 2026","Mar 16, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",4.0
+19K364,I.S. 364 Gateway,Brooklyn,11239,86.0,0.23,30.1,4.19,False,0,0,0,0,False,,,
+19K404,Academy for Young Writers,Brooklyn,11239,86.0,0.23,30.1,4.19,True,2,1,3,0,True,"Jul 23, 2026","Jan 30, 2026: Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",4.0
+19K409,East New York Family Academy,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,1,1,1,True,"Jul 21, 2026","Jul 21, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+19K422,Spring Creek Community School,Brooklyn,11239,86.0,0.23,30.1,4.19,True,2,1,3,0,True,"Jul 23, 2026","Jan 30, 2026: Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",4.0
+19K452,Frederick Douglass Academy VIII Middle School,Brooklyn,11239,86.0,0.23,30.1,4.19,True,2,1,2,1,True,"Jul 23, 2026","Jul 23, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+19K654,Van Siclen Community Middle School,Brooklyn,11207,884.0,2.32,31.7,7.12,True,1,0,1,0,True,"May 08, 2026",,9.0
+20K163,P.S. 163 Bath Beach,Brooklyn,11214,385.0,1.01,37.4,3.05,True,2,1,2,0,True,"Aug 05, 2026","Mar 03, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+19K661,Vista Academy,Brooklyn,11208,581.0,1.52,29.8,3.56,True,3,1,5,0,True,"Oct 13, 2026","Oct 08, 2026: Sewage disposal system is not provided, improper, inadequate or unapproved.",2.0
+19K662,Liberty Avenue Middle School,Brooklyn,11208,581.0,1.52,29.8,3.56,True,3,1,5,0,True,"Oct 13, 2026","Oct 08, 2026: Sewage disposal system is not provided, improper, inadequate or unapproved.",2.0
+19K663,School of the Future Brooklyn,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,2,2,0,True,"Sep 25, 2026","Sep 25, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",2.0
+19K678,East New York Middle School of Excellence,Brooklyn,11208,581.0,1.52,29.8,3.56,True,2,2,1,0,True,"May 21, 2026","May 21, 2026: Food Protection Certificate (FPC) not held by manager or supervisor of food operations.",3.0
+19K907,Legacy School of the Arts,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,1,2,1,True,"Jul 13, 2026","May 26, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+19K935,M.S. 935,,,0.0,0.0,,,False,0,0,0,0,False,,,
+20K030,P.S./I.S. 30 Mary White Ovington,Brooklyn,11209,287.0,0.75,27.5,3.62,True,3,0,0,0,False,"Jul 08, 2026",,10.0
+20K062,J.H.S. 062 Ditmas,Brooklyn,11218,311.0,0.81,34.7,2.63,True,2,0,1,0,True,"Jun 02, 2026",,9.0
+20K104,P.S./I.S. 104 The Fort Hamilton School,Brooklyn,11209,287.0,0.75,27.5,3.62,True,2,0,1,0,True,"May 12, 2026",,9.0
+20K180,The SEEALL Academy,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,1,3,1,True,"Oct 14, 2026","Apr 20, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+20K187,The Christa McAuliffe School\I.S. 187,Brooklyn,11219,322.0,0.84,45.7,1.44,True,1,0,1,0,True,"Apr 20, 2026",,9.0
+20K192,P.S. 192 - The Magnet School for Math and Science Inquiry,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,1,1,0,True,"Jul 07, 2026","Jul 07, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+20K201,J.H.S. 201 The Dyker Heights,Brooklyn,11228,235.0,0.62,32.4,5.0,True,2,0,0,0,False,"Jul 16, 2026",,10.0
+21K238,P.S. 238 Anne Sullivan,Brooklyn,11223,376.0,0.99,32.4,3.16,True,2,0,1,0,True,"Jul 15, 2026",,9.0
+20K220,J.H.S. 220 John J. Pershing,Brooklyn,11220,448.0,1.17,34.7,2.95,True,2,3,2,0,True,"Jul 29, 2026","Feb 03, 2026: Hot TCS food item not held at or above 140 °F.",0.0
+20K223,J.H.S. 223 The Montauk,Brooklyn,11204,315.0,0.83,51.4,1.83,True,1,0,2,0,True,"Jul 20, 2026",,8.0
+20K227,J.H.S. 227 Edward B. Shallow,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,0,4,0,True,"Jul 27, 2026",,6.0
+20K229,P.S. 229 Dyker,Brooklyn,11228,235.0,0.62,32.4,5.0,True,2,0,1,0,True,"Jul 07, 2026",,9.0
+23K184,P.S. 184 Newport,Brooklyn,11212,569.0,1.49,33.0,5.04,True,1,1,2,1,True,"Apr 24, 2026","Apr 24, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+20K259,J.H.S. 259 William Mckinley,Brooklyn,11228,235.0,0.62,32.4,5.0,True,2,0,1,0,True,"Jul 16, 2026",,9.0
+20K609,Urban Assembly School for Criminal Justice,Brooklyn,11204,315.0,0.83,51.4,1.83,True,1,0,2,0,True,"Jul 20, 2026",,8.0
+20K686,Brooklyn School of Inquiry,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,0,0,0,False,"Jul 07, 2026",,10.0
+20K936,M.S. 936,Brooklyn,11220,448.0,1.17,34.7,2.95,False,0,0,0,0,False,,,
+21K095,P.S. 095 The Gravesend,Brooklyn,11223,376.0,0.99,32.4,3.16,True,2,1,3,1,True,"Aug 12, 2026","Aug 12, 2026: Live roaches in facility's food or non-food area.",2.0
+21K096,I.S. 096 Seth Low,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,1,3,1,True,"Jul 20, 2026","Jul 20, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+21K098,I.S. 98 Bay Academy,Brooklyn,11235,421.0,1.1,34.5,5.11,True,2,0,1,0,True,"Jul 30, 2026",,9.0
+21K099,P.S. 099 Isaac Asimov,Brooklyn,11230,311.0,0.81,35.5,2.03,True,3,2,4,0,True,"Sep 23, 2026","Jun 22, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+21K121,P.S. 121 Nelson A. Rockefeller,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,0,2,0,True,"Jun 10, 2026",,8.0
+21K209,P.S. 209 Margaret Mead,Brooklyn,11235,421.0,1.1,34.5,5.11,True,2,1,3,1,True,"Jul 30, 2026","Mar 02, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+21K225,P.S. K225 - The Eileen E. Zaglin,Brooklyn,11235,421.0,1.1,34.5,5.11,True,2,0,2,0,True,"Jul 14, 2026",,8.0
+21K226,P.S. 226 Alfred De B. Mason,Brooklyn,11204,315.0,0.83,51.4,1.83,True,2,0,1,0,True,"Jul 22, 2026",,9.0
+21K228,I.S. 228 David A. Boody,Brooklyn,11223,376.0,0.99,32.4,3.16,True,2,0,2,0,True,"Oct 16, 2026",,8.0
+24Q005,I.S. 5 - The Walter Crowley Intermediate School,Queens,11373,284.0,0.74,34.6,2.16,True,2,0,0,0,False,"Aug 04, 2026",,10.0
+21K239,Mark Twain I.S. 239 for the Gifted & Talented,Brooklyn,11224,194.0,0.51,22.0,4.58,True,2,1,2,1,True,"Sep 29, 2026","Sep 29, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+21K281,I.S. 281 Joseph B Cavallaro,Brooklyn,11214,385.0,1.01,37.4,3.05,True,2,0,2,0,True,"Jul 24, 2026",,8.0
+21K288,P.S. 288 The Shirley Tanyhill,Brooklyn,11224,194.0,0.51,22.0,4.58,True,2,0,1,0,True,"Jul 23, 2026",,9.0
+21K303,I.S. 303 Herbert S. Eisenberg,Brooklyn,11224,194.0,0.51,22.0,4.58,True,2,0,2,0,True,"Aug 03, 2026",,8.0
+21K468,Kingsborough Early College School,Brooklyn,11214,385.0,1.01,37.4,3.05,True,2,0,1,0,True,"Jul 24, 2026",,9.0
+21K690,Brooklyn Studio Secondary School,Brooklyn,11214,385.0,1.01,37.4,3.05,True,4,0,4,0,True,"Jul 22, 2026",,6.0
+22K014,J.H.S. 014 Shell Bank,Brooklyn,11235,421.0,1.1,34.5,5.11,True,2,1,2,1,True,"Aug 11, 2026","Feb 10, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+22K078,J.H.S. 078 Roy H. Mann,Brooklyn,11234,717.0,1.88,30.1,5.94,True,2,1,1,1,True,"Jul 29, 2026","Feb 03, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+22K109,P.S. 109,Brooklyn,11203,497.0,1.3,30.7,5.92,True,2,0,0,0,False,"Jul 16, 2026",,10.0
+22K206,P.S. 206 Joseph F Lamb,Brooklyn,11229,311.0,0.81,33.8,2.74,True,2,1,0,0,True,"May 05, 2026","May 05, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",7.0
+22K207,P.S. 207 Elizabeth G. Leary,Brooklyn,11234,717.0,1.88,30.1,5.94,True,3,1,2,0,True,"Jul 08, 2026","Jan 27, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",5.0
+22K234,W.A. Cunningham I.S. 234,Brooklyn,11229,311.0,0.81,33.8,2.74,True,2,2,2,0,True,"May 07, 2026","Nov 26, 2025: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",2.0
+22K240,Andries Hudde,Brooklyn,11210,298.0,0.78,36.1,3.29,True,2,0,2,0,True,"Jul 07, 2026",,8.0
+22K278,J.H.S. 278 Marine Park,Brooklyn,11229,311.0,0.81,33.8,2.74,True,2,1,3,1,True,"Jul 28, 2026","Mar 05, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+22K381,I. S. 381,Brooklyn,11210,298.0,0.78,36.1,3.29,True,2,0,2,0,True,"Jul 07, 2026",,8.0
+22K890,M.S. 890,Brooklyn,11218,311.0,0.81,34.7,2.63,True,2,0,0,0,False,"Jul 23, 2026",,10.0
+23K041,P.S. 041 Francis White,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,1,2,0,True,"Jul 14, 2026","Jul 14, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+23K155,P.S./ I.S. 155 Nicholas Herkimer,Brooklyn,11233,395.0,1.03,28.0,3.85,True,3,5,7,1,True,"Oct 30, 2026","Oct 30, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+23K178,P.S. 178 Saint Clair Mckelway,Brooklyn,11233,395.0,1.03,28.0,3.85,True,2,0,3,0,True,"Jul 29, 2026",,7.0
+23K323,P.S./I.S. 323,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,1,0,0,True,"Oct 06, 2026","Feb 02, 2026: Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",7.0
+23K363,Brownsville Collaborative Middle School,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,0,4,0,True,"Jul 16, 2026",,6.0
+23K392,I.S. 392,Brooklyn,11212,569.0,1.49,33.0,5.04,True,3,3,4,2,True,"Sep 25, 2026","Sep 25, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+23K518,Kappa V,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,0,4,0,True,"Aug 17, 2026",,6.0
+23K522,Mott Hall IV,Brooklyn,11233,395.0,1.03,28.0,3.85,True,2,1,3,1,True,"Jul 29, 2026","Jul 29, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+23K644,Eagle Academy for Young Men II,Brooklyn,11233,395.0,1.03,28.0,3.85,True,2,1,3,1,True,"Jul 29, 2026","Jul 29, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+23K664,Brooklyn Environmental Exploration School,Brooklyn,11233,395.0,1.03,28.0,3.85,True,1,0,1,0,True,"Oct 13, 2026",,9.0
+23K668,Riverdale Avenue Middle School,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,0,1,0,True,"Jul 31, 2026",,9.0
+23K671,Mott Hall Bridges Academy,Brooklyn,11212,569.0,1.49,33.0,5.04,True,2,1,0,0,True,"Oct 06, 2026","Feb 02, 2026: Sanitized equipment or utensil, including in-use food dispensing utensil, improperly used or stored.",7.0
+24Q049,P.S. 049 Dorothy Bonawit Kole,Queens,11379,115.0,0.3,45.4,2.44,True,2,1,0,0,True,"Oct 08, 2026","Oct 08, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+24Q061,I.S. 061 Leonardo Da Vinci,Queens,11368,504.0,1.32,36.6,2.65,True,2,1,2,0,True,"Jul 17, 2026","Feb 03, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+24Q073,I.S. 73 - The Frank Sansivieri Intermediate School,Queens,11378,171.0,0.45,38.5,3.16,True,3,2,5,2,True,"Aug 05, 2026","May 04, 2026: Live roaches in facility's food or non-food area.",0.0
+24Q077,I.S. 077,Queens,11385,436.0,1.14,33.2,3.51,True,2,1,4,1,True,"May 13, 2026","Dec 08, 2025: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+25Q237,I.S. 237,Queens,11355,204.0,0.53,50.9,2.13,True,2,0,4,0,True,"Jul 17, 2026",,6.0
+24Q087,P.S./I.S. 087 Middle Village,Queens,11379,115.0,0.3,45.4,2.44,True,2,0,3,0,True,"Jun 09, 2026",,7.0
+24Q093,I.S. 093 Ridgewood,Queens,11385,436.0,1.14,33.2,3.51,True,2,1,2,1,True,"Aug 04, 2026","Aug 04, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+24Q102,P.S. 102 Bayview,Queens,11373,284.0,0.74,34.6,2.16,True,2,2,5,1,True,"Jul 23, 2026","Mar 04, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+24Q113,P.S./I.S. 113 Anthony J. Pranzo,Queens,11385,436.0,1.14,33.2,3.51,True,1,0,0,0,False,"Mar 09, 2026",,10.0
+25Q025,I.S. 025 Adrien Block,Queens,11358,115.0,0.3,37.7,2.28,True,1,0,1,0,True,"Feb 13, 2026",,9.0
+24Q119,I.S. 119 The Glendale,Queens,11385,436.0,1.14,33.2,3.51,True,2,1,1,1,True,"May 01, 2026","Dec 03, 2025: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+24Q125,I.S. 125 Thom J. McCann Woodside,Queens,11377,273.0,0.72,36.8,2.52,True,2,1,2,1,True,"Aug 04, 2026","Aug 04, 2026: Live roaches in facility's food or non-food area.",3.0
+24Q128,"P.S. 128 The Lorraine Tuzzo, Juniper Valley Elementary School",Queens,11379,115.0,0.3,45.4,2.44,True,2,1,0,0,True,"Aug 05, 2026","Mar 02, 2026: Food contact surface not properly washed, rinsed and sanitized after each use and following any activity when contamination may have occurred.",7.0
+24Q311,Corona Arts & Sciences Academy,Queens,11368,504.0,1.32,36.6,2.65,True,2,0,2,0,True,"Sep 23, 2026",,8.0
+24Q560,"Robert F. Wagner, Jr. Secondary School for Arts and Technology",Queens,11101,260.0,0.68,28.7,8.89,True,2,0,1,0,True,"Jul 13, 2026",,9.0
+25Q185,J.H.S. 185 Edward Bleeker,Queens,11354,187.0,0.49,37.3,3.5,True,2,0,1,0,True,"Jul 10, 2026",,9.0
+25Q189,J.H.S. 189 Daniel Carter Beard,Queens,11355,204.0,0.53,50.9,2.13,True,2,0,1,0,True,"Jul 29, 2026",,9.0
+25Q194,J.H.S. 194 William Carr,Queens,11357,153.0,0.4,27.0,2.83,True,2,0,1,0,True,"Jul 14, 2026",,9.0
+25Q200,P.S./M.S. 200 - The Magnet School of Global Studies and Leadership,Queens,11365,173.0,0.45,28.6,3.02,True,1,0,0,0,False,"Mar 16, 2026",,10.0
+25Q219,P.S. 219 Paul Klapper,Queens,11367,188.0,0.49,28.3,3.52,True,2,0,2,0,True,"Oct 20, 2026",,8.0
+25Q250,I.S. 250 The Robert F. Kennedy Community Middle School,Queens,11366,85.0,0.22,18.9,7.1,True,2,0,0,0,False,"Oct 13, 2026",,10.0
+25Q252,The Queens School of Inquiry,Queens,11366,85.0,0.22,18.9,7.1,True,2,0,0,0,False,"Oct 13, 2026",,10.0
+25Q281,East-West School of International Studies,Queens,11355,204.0,0.53,50.9,2.13,True,2,0,4,0,True,"Jul 17, 2026",,6.0
+25Q285,World Journalism Preparatory: A College Board School,Queens,11358,115.0,0.3,37.7,2.28,True,1,0,1,0,True,"Feb 13, 2026",,9.0
+25Q294,BELL Academy,Queens,11360,61.0,0.16,23.2,2.89,True,2,0,0,0,False,"May 29, 2026",,10.0
+25Q379,College Point Collaborative,Queens,11356,83.0,0.22,44.6,1.76,True,1,1,1,1,True,"Mar 24, 2026","Mar 24, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+25Q499,"The Queens College School for Math, Science and Technology",Queens,11367,188.0,0.49,28.3,3.52,True,2,3,3,2,True,"Jul 22, 2026","Jul 22, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+26Q067,J.H.S. 067 Louis Pasteur,Queens,11362,129.0,0.34,28.8,9.34,True,3,1,2,0,True,"Aug 07, 2026","May 18, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+26Q074,J.H.S. 074 Nathaniel Hawthorne,Queens,11364,181.0,0.47,20.5,3.93,True,2,4,4,2,True,"Oct 14, 2026","Oct 14, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+26Q266,P.S./I.S. 266,Queens,11426,124.0,0.32,17.0,7.98,True,1,0,0,0,False,"Jul 29, 2026",,10.0
+26Q158,M.S. 158 Marie Curie,Queens,11361,146.0,0.38,28.5,3.63,True,1,0,0,0,False,"Apr 21, 2026",,10.0
+26Q172,Irwin Altman Middle School 172,Queens,11004,50.0,0.13,36.2,2.48,True,2,1,1,1,True,"Jul 13, 2026","Jul 13, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",4.0
+26Q178,P.S./ IS 178 Holliswood,Queens,11423,171.0,0.45,29.5,6.11,True,2,0,2,0,True,"Aug 03, 2026",,8.0
+26Q216,J.H.S. 216 George J. Ryan,Queens,11365,173.0,0.45,28.6,3.02,True,1,0,1,0,True,"Apr 20, 2026",,9.0
+27Q042,P.S./M.S 042 R. Vernam,Queens,11692,80.0,0.21,31.4,1.68,True,2,1,2,0,True,"Aug 12, 2026","Aug 12, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",5.0
+27Q043,P.S. 043,Queens,11691,321.0,0.84,27.8,2.67,True,3,2,4,1,True,"Aug 05, 2026","Aug 05, 2026: Filth flies or food/refuse/sewage associated with (FRSA) flies or other nuisance pests in establishment’s food and/or non-food areas. FRSA flies include house flies, blow flies, bottle flies, flesh flies, drain flies, Phorid flies and fruit flies.",0.0
+27Q047,P.S. 047 Chris Galas,Queens,11693,77.0,0.2,23.7,4.2,True,2,0,1,0,True,"Aug 13, 2026",,9.0
+27Q053,M.S. 053 Brian Piccolo,Queens,11691,321.0,0.84,27.8,2.67,True,2,2,2,1,True,"Aug 05, 2026","May 07, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+27Q105,P.S. 105 The Bay School,Queens,11691,321.0,0.84,27.8,2.67,True,2,0,0,0,False,"Oct 05, 2026",,10.0
+27Q114,P.S./M.S. 114 Belle Harbor,Queens,11694,59.0,0.15,24.1,1.8,True,2,0,4,0,True,"Jun 15, 2026",,6.0
+27Q207,P.S. 207 Rockwood Park,Queens,11414,117.0,0.31,41.1,2.88,True,1,0,1,0,True,"May 01, 2026",,9.0
+27Q124,P.S. 124 Osmond A Church,Queens,11420,297.0,0.78,38.9,4.98,True,2,0,1,0,True,"Jul 22, 2026",,9.0
+27Q137,M.S. 137 America's School of Heroes,Queens,11417,130.0,0.34,44.4,2.91,True,2,1,3,0,True,"Sep 22, 2026","Jan 20, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",4.0
+27Q146,P.S. 146 Howard Beach,Queens,11414,117.0,0.31,41.1,2.88,True,1,1,2,0,True,"Feb 06, 2026","Feb 06, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+27Q183,P.S. 183 Dr. Richard R. Green,Queens,11693,77.0,0.2,23.7,4.2,True,2,2,5,1,True,"Jul 30, 2026","Jul 30, 2026: Live roaches in facility's food or non-food area.",0.0
+27Q202,J.H.S. 202 Robert H. Goddard,Queens,11417,130.0,0.34,44.4,2.91,True,1,0,1,0,True,"Mar 11, 2026",,9.0
+27Q210,J.H.S. 210 Elizabeth Blackwell,Queens,11416,99.0,0.26,36.6,2.89,True,2,3,4,1,True,"Jul 24, 2026","Jul 24, 2026: Live roaches in facility's food or non-food area.",0.0
+27Q226,J.H.S. 226 Virgil I. Grissom,Queens,11420,297.0,0.78,38.9,4.98,True,3,4,6,2,True,"Aug 10, 2026","Aug 10, 2026: Live roaches in facility's food or non-food area.",0.0
+27Q232,P.S. 232 Lindenwood,Queens,11414,117.0,0.31,41.1,2.88,True,3,0,2,0,True,"Jul 09, 2026",,8.0
+27Q262,Channel View School for Research,Queens,11694,59.0,0.15,24.1,1.8,True,3,3,5,1,True,"Oct 08, 2026","Aug 03, 2026: Food Protection Certificate (FPC) not held by manager or supervisor of food operations.",0.0
+27Q282,Knowledge and Power Preparatory Academy VI,Queens,11691,321.0,0.84,27.8,2.67,True,2,0,2,0,True,"Aug 05, 2026",,8.0
+27Q309,Academy of Medical Technology: A College Board School,Queens,11691,321.0,0.84,27.8,2.67,True,2,0,2,0,True,"Aug 05, 2026",,8.0
+27Q318,Waterside School For Leadership,Queens,11694,59.0,0.15,24.1,1.8,True,1,1,3,0,True,"Jun 03, 2026","Jun 03, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",4.0
+27Q319,Village Academy,Queens,11691,321.0,0.84,27.8,2.67,True,2,2,2,1,True,"Aug 05, 2026","May 07, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+27Q323,Scholars' Academy,Queens,11694,59.0,0.15,24.1,1.8,True,3,2,4,1,True,"Oct 01, 2026","Jun 12, 2026: Raw, cooked or prepared food is adulterated, contaminated, cross-contaminated, or not discarded in accordance with HACCP plan.",0.0
+27Q333,Goldie Maple Academy,Queens,11692,80.0,0.21,31.4,1.68,True,1,0,2,0,True,"May 07, 2026",,8.0
+28Q008,J.H.S. 008 Richard S. Grossley,Queens,11433,227.0,0.59,29.9,4.08,True,2,1,2,0,True,"Jun 11, 2026","Jan 30, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+28Q072,Catherine & Count Basie Middle School 72,Queens,11434,474.0,1.24,38.8,4.66,True,2,0,4,0,True,"Jul 31, 2026",,6.0
+28Q157,J.H.S. 157 Stephen A. Halsey,Queens,11374,142.0,0.37,23.7,3.71,True,1,2,2,1,True,"Apr 15, 2026","Apr 15, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+28Q167,Metropolitan Expeditionary Learning School,Queens,11375,292.0,0.76,26.0,3.83,True,2,2,4,0,True,"Jul 21, 2026","Feb 03, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+28Q310,Queens Collegiate: A College Board School,Queens,11432,320.0,0.84,31.3,4.33,True,1,1,3,1,True,"Aug 03, 2026","Aug 03, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",2.0
+28Q190,J.H.S. 190 Russell Sage,Queens,11375,292.0,0.76,26.0,3.83,True,2,0,2,0,True,"Jul 21, 2026",,8.0
+28Q217,J.H.S. 217 Robert A. Van Wyck,Queens,11435,319.0,0.84,31.4,3.94,True,2,0,2,0,True,"Jul 15, 2026",,8.0
+28Q284,York Early College Academy,Queens,11433,227.0,0.59,29.9,4.08,True,2,1,2,0,True,"Jun 11, 2026","Jan 30, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+28Q287,The Emerson School,Queens,11433,227.0,0.59,29.9,4.08,True,2,1,2,0,True,"Jun 11, 2026","Jan 30, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+28Q332,Redwood Middle School,Queens,11434,474.0,1.24,38.8,4.66,True,2,0,4,0,True,"Jul 31, 2026",,6.0
+28Q358,M.S. 358,Queens,11432,320.0,0.84,31.3,4.33,True,2,0,0,0,False,"May 29, 2026",,10.0
+28Q680,Queens Gateway to Health Sciences Secondary School,Queens,11432,320.0,0.84,31.3,4.33,True,2,0,1,0,True,"Jun 03, 2026",,9.0
+28Q896,"Young Women's Leadership School, Queens",Queens,11432,320.0,0.84,31.3,4.33,True,2,1,3,0,True,"May 11, 2026","Dec 01, 2025: After cooking or removal from hot holding, TCS food not cooled by an approved method whereby the internal temperature is reduced from 140 °F to 70 °F or less within 2 hours, and from 70 °F to 41 °F or less within 4 additional hours.",4.0
+29Q059,I.S. 059 Springfield Gardens,Queens,11413,299.0,0.78,39.5,5.24,True,2,1,0,0,True,"Jul 22, 2026","Jul 22, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",7.0
+29Q109,Jean Nuzzi Intermediate School,Queens,11428,84.0,0.22,42.1,3.78,True,2,3,4,1,True,"May 13, 2026","May 13, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",0.0
+29Q116,P.S./I.S. 116 William C. Hughley,Queens,11433,227.0,0.59,29.9,4.08,True,2,0,1,0,True,"Oct 08, 2026",,9.0
+29Q138,P.S./M.S. 138 Sunrise,Queens,11422,240.0,0.63,34.3,6.6,False,0,0,0,0,False,,,
+29Q147,P.S./M.S. 147 Ronald McNair,Queens,11411,164.0,0.43,27.3,6.92,True,2,1,7,1,True,"Aug 06, 2026","Aug 06, 2026: Live roaches in facility's food or non-food area.",0.0
+29Q192,I.S. 192 The Linden,Queens,11412,217.0,0.57,34.0,4.56,True,3,6,8,2,True,"Aug 04, 2026","Aug 04, 2026: Live roaches in facility's food or non-food area.",0.0
+29Q208,P.S./I.S. 208,Queens,11426,124.0,0.32,17.0,7.98,True,2,0,1,0,True,"Jul 29, 2026",,9.0
+29Q238,I.S. 238 - Susan B. Anthony Academy,Queens,11423,171.0,0.45,29.5,6.11,True,2,2,2,2,True,"Jun 01, 2026","Jun 01, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+29Q259,Pathways College Preparatory School: A College Board School,Queens,11412,217.0,0.57,34.0,4.56,True,3,6,8,2,True,"Aug 04, 2026","Aug 04, 2026: Live roaches in facility's food or non-food area.",0.0
+30Q111,P.S. 111 Jacob Blackwell,Queens,11101,260.0,0.68,28.7,8.89,True,2,1,2,0,True,"Oct 05, 2026","Jan 12, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",5.0
+29Q268,P.S./I.S. 268,Queens,11433,227.0,0.59,29.9,4.08,True,1,0,0,0,False,"Mar 02, 2026",,10.0
+29Q270,The Gordon Parks School,Queens,11422,240.0,0.63,34.3,6.6,True,2,0,2,0,True,"Aug 10, 2026",,8.0
+29Q283,Preparatory Academy for Writers: A College Board School,Queens,11413,299.0,0.78,39.5,5.24,True,2,3,6,2,True,"Aug 05, 2026","Aug 05, 2026: Live roaches in facility's food or non-food area.",0.0
+29Q289,Queens United Middle School,Queens,11413,299.0,0.78,39.5,5.24,True,2,1,4,0,True,"Jul 22, 2026","Feb 06, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",3.0
+29Q295,P.S./I.S. 295,Queens,11428,84.0,0.22,42.1,3.78,False,0,0,0,0,False,,,
+29Q327,Eagle Academy for Young Men III,Queens,11434,474.0,1.24,38.8,4.66,True,2,0,1,0,True,"Jul 16, 2026",,9.0
+29Q355,Collaborative Arts Middle School,Queens,11413,299.0,0.78,39.5,5.24,True,1,1,1,0,True,"Mar 23, 2026","Mar 23, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+29Q356,Community Voices Middle School,Queens,11413,299.0,0.78,39.5,5.24,True,1,1,1,0,True,"Mar 23, 2026","Mar 23, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+30Q010,I.S. 010 Horace Greeley,Queens,11103,114.0,0.3,41.1,3.39,True,2,2,2,1,True,"Aug 03, 2026","Aug 03, 2026: Cold TCS food item held above 41 °F; smoked or processed fish held above 38 °F; intact raw eggs held above 45 °F; or reduced oxygen packaged (ROP) TCS foods held above required temperatures except during active necessary preparation.",0.0
+30Q078,P.S./I.S. 78Q,Queens,11109,2.0,0.01,50.0,0.13,True,1,0,1,0,True,"May 26, 2026",,9.0
+30Q122,P.S. 122 Mamie Fay,Queens,11105,87.0,0.23,34.0,2.5,True,1,0,1,0,True,"May 28, 2026",,9.0
+30Q126,Albert Shanker School for Visual and Performing Arts,Queens,11106,94.0,0.25,45.1,2.38,True,2,1,0,0,True,"Jul 17, 2026","Jan 12, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",7.0
+30Q127,P.S. 127 Aerospace Science Magnet School,Queens,11369,172.0,0.45,37.8,4.07,True,2,3,4,2,True,"Aug 06, 2026","Aug 06, 2026: Live roaches in facility's food or non-food area.",0.0
+30Q141,I.S. 141 The Steinway,Queens,11105,87.0,0.23,34.0,2.5,True,2,0,2,0,True,"May 28, 2026",,8.0
+30Q145,I.S. 145 Joseph Pulitzer,Queens,11372,190.0,0.5,41.6,1.89,True,2,0,0,0,False,"Jul 20, 2026",,10.0
+30Q204,I.S. 204 Oliver W. Holmes,Queens,11106,94.0,0.25,45.1,2.38,True,2,1,3,1,True,"Jul 21, 2026","Jul 21, 2026: Live roaches in facility's food or non-food area.",2.0
+30Q227,I.S. 227 Louis Armstrong,Queens,11369,172.0,0.45,37.8,4.07,True,2,3,4,2,True,"Aug 06, 2026","Aug 06, 2026: Live roaches in facility's food or non-food area.",0.0
+30Q230,I.S. 230,Queens,11372,190.0,0.5,41.6,1.89,True,2,2,4,2,True,"May 14, 2026","May 14, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+30Q235,Academy for New Americans,Queens,11102,63.0,0.17,37.5,3.18,True,1,2,3,1,True,"May 21, 2026","May 21, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+30Q286,"Young Women's Leadership School, Astoria",Queens,11102,63.0,0.17,37.5,3.18,True,2,0,4,0,True,"May 11, 2026",,6.0
+30Q291,Hunters Point Community Middle School,Queens,11101,260.0,0.68,28.7,8.89,True,2,0,1,0,True,"Jul 31, 2026",,9.0
+30Q300,The 30th Avenue School,Queens,11102,63.0,0.17,37.5,3.18,True,2,1,1,0,True,"Oct 09, 2026","Mar 05, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+30Q580,Baccalaureate School for Global Education,Queens,11106,94.0,0.25,45.1,2.38,True,2,3,4,0,True,"Apr 16, 2026","Dec 17, 2025: Hot TCS food item that has been cooked and cooled is being held for service without first being reheated to 165º F or above within 2 hours.",0.0
+31R002,I.S. R002 George L. Egbert,Staten Island,10306,527.0,1.38,27.0,6.89,True,2,0,3,0,True,"Jul 27, 2026",,7.0
+31R063,Marsh Avenue School for Expeditionary Learning,Staten Island,10314,576.0,1.51,21.9,5.8,True,2,0,1,0,True,"Aug 10, 2026",,9.0
+31R007,I.S. 007 Elias Bernstein,Staten Island,10312,384.0,1.01,26.0,5.18,True,2,0,0,0,False,"Jul 28, 2026",,10.0
+31R024,I.S. 024 Myra S. Barnes,Staten Island,10308,89.0,0.23,26.5,2.54,True,2,0,1,0,True,"Jun 10, 2026",,9.0
+31R027,I.S. 027 Anning S. Prall,Staten Island,10310,196.0,0.51,29.6,5.71,True,2,0,2,0,True,"Aug 04, 2026",,8.0
+31R028,The Eagle Academy for Young Men of Staten Island,Staten Island,10304,265.0,0.69,26.0,6.11,True,2,0,2,0,True,"Jul 29, 2026",,8.0
+31R072,I.S. 072 Rocco Laurie,Staten Island,10314,576.0,1.51,21.9,5.8,True,2,1,4,1,True,"Oct 15, 2026","Oct 15, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+31R034,I.S. 034 Tottenville,Staten Island,10307,46.0,0.12,21.0,3.15,True,1,0,1,0,True,"Jun 01, 2026",,9.0
+31R048,P.S. 048 William G. Wilcox,Staten Island,10304,265.0,0.69,26.0,6.11,True,2,2,1,1,True,"Jul 28, 2026","Mar 12, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",1.0
+31R049,I.S. 49 Berta A. Dreyfus,Staten Island,10304,265.0,0.69,26.0,6.11,True,2,0,2,0,True,"Jul 29, 2026",,8.0
+31R051,I.S. 051 Edwin Markham,Staten Island,10302,167.0,0.44,31.6,6.6,False,0,0,0,0,False,,,
+31R061,I.S. 061 William A Morris,Staten Island,10301,274.0,0.72,20.1,7.52,True,2,1,3,0,True,"Jul 29, 2026","May 07, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",4.0
+31R075,I.S. 075 Frank D. Paulo,Staten Island,10312,384.0,1.01,26.0,5.18,True,2,0,1,0,True,"Jun 11, 2026",,9.0
+31R080,The Michael J. Petrides School,Staten Island,10301,274.0,0.72,20.1,7.52,True,2,0,1,0,True,"Jul 09, 2026",,9.0
+31R861,Staten Island School of Civic Leadership,Staten Island,10314,576.0,1.51,21.9,5.8,True,2,1,1,0,True,"Oct 29, 2026","Mar 24, 2026: Personal cleanliness is inadequate. Outer garment soiled with possible contaminant. Effective hair restraint not worn where required. Jewelry worn on hands or arms. Fingernail polish worn or fingernails not kept clean and trimmed.",6.0
+32K045,P.S./I.S. 045 Horace E. Greene,Brooklyn,11207,884.0,2.32,31.7,7.12,True,1,1,2,1,True,"May 05, 2026","May 05, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",3.0
+32K162,J.H.S. 162 The Willoughby,Brooklyn,11237,208.0,0.54,25.1,4.36,True,2,2,3,0,True,"Apr 30, 2026","Jan 07, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",1.0
+32K291,J.H.S. 291 Roland Hayes,Brooklyn,11221,352.0,0.92,27.3,4.04,True,2,1,1,0,True,"May 29, 2026","May 29, 2026: Food, supplies, or equipment not protected from potential source of contamination during storage, preparation, transportation, display, service or from customer’s refillable, reusable container. Condiments not in single-service containers or dispensed directly by the vendor.",6.0
+32K347,I.S. 347 School of Humanities,Brooklyn,11221,352.0,0.92,27.3,4.04,True,1,0,2,0,True,"Apr 30, 2026",,8.0
+32K349,"I.S. 349 Math, Science & Tech.",Brooklyn,11221,352.0,0.92,27.3,4.04,True,1,0,2,0,True,"Apr 30, 2026",,8.0
+32K383,J.H.S. 383 Philippa Schuyler,Brooklyn,11237,208.0,0.54,25.1,4.36,True,3,2,2,2,True,"Jul 28, 2026","Jan 07, 2026: Evidence of mice or live mice in establishment's food or non-food areas.",0.0
+32K384,P.S. /I.S. 384 Frances E. Carter,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,0,1,0,True,"Jul 09, 2026",,9.0
+32K562,Evergreen Middle School for Urban Exploration,Brooklyn,11207,884.0,2.32,31.7,7.12,True,2,2,3,1,True,"Jul 09, 2026","Jul 09, 2026: Live roaches in facility's food or non-food area.",0.0

@@ -1,2 +1,6 @@
 kagglehub
 pandas
+folium
+numpy
+requests
+pytest

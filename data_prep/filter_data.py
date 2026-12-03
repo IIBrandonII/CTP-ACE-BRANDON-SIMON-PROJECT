@@ -2,8 +2,9 @@ from pathlib import Path
 
 import pandas as pd
 
-RAW_DIR = Path(__file__).parent / "kraggle_data"
-OUT_DIR = Path(__file__).parent / "filtered_data"  # small enough to commit
+ROOT = Path(__file__).resolve().parent.parent  # the project folder (this file is one level down)
+RAW_DIR = ROOT / "kraggle_data"
+OUT_DIR = ROOT / "filtered_data"  # small enough to commit
 
 YEARS_BACK = 5
 MAX_AGE = 18  # keep people younger than this (change to 21 if needed)

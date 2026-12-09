@@ -1,0 +1,21 @@
+# Scholytics
+# Unified project dependencies
+# Normal setup installs sections 01 and 02; setup --research adds 03.
+# For a full scientific installation, use Python 3.13 (recommended).
+
+# 01 | Application and server
+fastapi==0.128.2
+uvicorn==0.48.0
+openpyxl==3.1.5
+
+# 02 | Automated testing
+pytest==9.0.2
+httpx==0.28.1
+playwright==1.57.0
+
+# 03 | Scientific research and geospatial analysis
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+pyshp==2.3.1
+shapely==2.1.2

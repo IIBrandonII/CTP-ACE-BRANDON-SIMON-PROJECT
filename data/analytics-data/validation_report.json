@@ -1,0 +1,296 @@
+{
+  "acquisition_families": 16,
+  "source_hashes_verified": true,
+  "public_rankings_approved": false,
+  "validation_scope": "internal integrity, reproducibility, spatial cross-check and sensitivity; no external outcome or expert validation",
+  "identity": {
+    "input_locations": 1904,
+    "points": 1950,
+    "catalog": 1394,
+    "exclusions": {
+      "outside_open_K8_overlap_scope": 469,
+      "point_key_or_building_mismatch": 42
+    },
+    "unmapped_dbns": [
+      "03M862",
+      "05M514",
+      "08X636",
+      "09X163",
+      "15K428",
+      "16K628",
+      "17K969",
+      "21K968",
+      "24Q437",
+      "30Q439",
+      "31R085",
+      "75Q438",
+      "75R089",
+      "75X654",
+      "84K125",
+      "84K680",
+      "84K766",
+      "84K785",
+      "84K879",
+      "84K895",
+      "84K978",
+      "84M168",
+      "84M263",
+      "84M338",
+      "84M383",
+      "84M726",
+      "84Q422",
+      "84Q433",
+      "84Q434",
+      "84Q436",
+      "84Q518",
+      "84Q704",
+      "84R083",
+      "84X347",
+      "84X613",
+      "84X617",
+      "84X629",
+      "84X630",
+      "84X638",
+      "84X653",
+      "84X718",
+      "84X780"
+    ],
+    "unmapped_catalog_count": 42,
+    "grade_field": "Grades (current export), not Grades Final",
+    "current_vs_final_grade_differences": 343,
+    "borough_counts": {
+      "Manhattan": 232,
+      "Bronx": 334,
+      "Brooklyn": 439,
+      "Queens": 315,
+      "Staten Island": 74
+    },
+    "sector_counts": {
+      "public": 1181,
+      "charter": 212,
+      "private": 1
+    },
+    "private_coverage": "Targeted supplement only",
+    "scope": "Any confirmed K–8 grade overlap; upper grades preserved; standalone early childhood listed separately"
+  },
+  "traffic": {
+    "crashes": 273484,
+    "pedestrians": 30142,
+    "crash_months": {
+      "2023-01": 7464,
+      "2023-02": 6884,
+      "2023-03": 8180,
+      "2023-04": 7772,
+      "2023-05": 8995,
+      "2023-06": 8191,
+      "2023-07": 8243,
+      "2023-08": 8015,
+      "2023-09": 8293,
+      "2023-10": 8717,
+      "2023-11": 7860,
+      "2023-12": 7994,
+      "2024-01": 7542,
+      "2024-02": 6841,
+      "2024-03": 7861,
+      "2024-04": 7161,
+      "2024-05": 8196,
+      "2024-06": 7967,
+      "2024-07": 7496,
+      "2024-08": 7640,
+      "2024-09": 7842,
+      "2024-10": 7796,
+      "2024-11": 7365,
+      "2024-12": 7610,
+      "2025-01": 6482,
+      "2025-02": 5987,
+      "2025-03": 7035,
+      "2025-04": 6924,
+      "2025-05": 7636,
+      "2025-06": 7486,
+      "2025-07": 7415,
+      "2025-08": 6992,
+      "2025-09": 7538,
+      "2025-10": 7538,
+      "2025-11": 7149,
+      "2025-12": 7377
+    },
+    "person_months": {
+      "2023-01": 945,
+      "2023-02": 689,
+      "2023-03": 847,
+      "2023-04": 683,
+      "2023-05": 855,
+      "2023-06": 711,
+      "2023-07": 704,
+      "2023-08": 672,
+      "2023-09": 824,
+      "2023-10": 995,
+      "2023-11": 948,
+      "2023-12": 955,
+      "2024-01": 966,
+      "2024-02": 790,
+      "2024-03": 846,
+      "2024-04": 737,
+      "2024-05": 825,
+      "2024-06": 775,
+      "2024-07": 687,
+      "2024-08": 730,
+      "2024-09": 838,
+      "2024-10": 976,
+      "2024-11": 1071,
+      "2024-12": 1138,
+      "2025-01": 880,
+      "2025-02": 779,
+      "2025-03": 814,
+      "2025-04": 783,
+      "2025-05": 829,
+      "2025-06": 730,
+      "2025-07": 688,
+      "2025-08": 611,
+      "2025-09": 848,
+      "2025-10": 979,
+      "2025-11": 932,
+      "2025-12": 1062
+    },
+    "unique_join_match": 30142,
+    "invalid_crash_coordinates": 17851,
+    "unknown_or_invalid_age": 1175,
+    "injured_or_killed_child_records": 3843,
+    "child_records_without_valid_crash_point": 155,
+    "unmatched_person_rows": 0,
+    "monthly_source_counts_not_independently_requeried": true,
+    "coordinate_missing_by_year": {
+      "2023": 7591,
+      "2024": 7619,
+      "2025": 2641
+    },
+    "invalid_age_by_year": {
+      "2023": 363,
+      "2024": 460,
+      "2025": 352
+    }
+  },
+  "spatial_check": {
+    "radius_m": 200,
+    "earth_radius_m": 6371008.8,
+    "independent_brute_force_checks": 21,
+    "mismatches": 0
+  },
+  "incident_sources": {
+    "2022-2023": {
+      "rows": 1860,
+      "duplicate_beds_rows": 0
+    },
+    "2023-2024": {
+      "rows": 1864,
+      "duplicate_beds_rows": 2
+    },
+    "2024-2025": {
+      "rows": 1870,
+      "duplicate_beds_rows": 0
+    }
+  },
+  "source_profiles": {
+    "cafeteria_rows": 20606,
+    "cafeteria_public_rows": 12365,
+    "latest_permit_rows": 2252,
+    "latest_permits": 1442,
+    "pm25_district_rows": 59,
+    "guardian_unique_dbns": 1846,
+    "student_unique_dbns": 1122,
+    "teacher_unique_dbns": 1761,
+    "enrollment_rows": 9388,
+    "quality_unique_dbns": 1362,
+    "directory_unique_dbns": {
+      "elementary": 2155,
+      "middle": 479
+    },
+    "geography_features": {
+      "elementary_school_zones_2024_2025.geojson": 770,
+      "neighborhood_boundaries.geojson": 262,
+      "zip_code_boundaries.geojson": 221,
+      "school_district_boundaries.geojson": 33,
+      "middle_school_zones_2024_2025.geojson": 279
+    }
+  },
+  "metrics": {
+    "child": {
+      "available": 1394,
+      "missing": 0,
+      "min": 0.07,
+      "max": 82.6
+    },
+    "incidents": {
+      "available": 1381,
+      "missing": 13,
+      "min": 0.04,
+      "max": 90.55
+    },
+    "cafeteria": {
+      "available": 1165,
+      "missing": 229,
+      "min": 0.21,
+      "max": 87.64
+    },
+    "traffic": {
+      "available": 1394,
+      "missing": 0,
+      "min": 0.04,
+      "max": 99.86
+    },
+    "air": {
+      "available": 1393,
+      "missing": 1,
+      "min": 0.14,
+      "max": 99.17
+    },
+    "perception": {
+      "available": 1214,
+      "missing": 180,
+      "min": 76.0,
+      "max": 100.0
+    }
+  },
+  "composite": {
+    "complete_cases": 1076,
+    "missing_cases": 318,
+    "equal_weight_sensitivity_mean_absolute_points": 3.831,
+    "equal_weight_sensitivity_max_absolute_points": 12.12
+  },
+  "directory_mentions": 395,
+  "sca": {
+    "rows": 3278,
+    "unique_rows": 3251,
+    "school_level_link": "not established: source codes are not DBNs; no inferred match used"
+  },
+  "validation": {
+    "all_72_months": true,
+    "unique_crash_and_person_ids": true,
+    "person_crash_join_and_date_match": true,
+    "all_spatial_checks_match": true,
+    "all_metric_values_bounded": true,
+    "public_ranking_gate": "closed; exposure, measurement validity, missingness and equity review outstanding"
+  },
+  "sensitivity": {
+    "radius_100m": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 6.707,
+      "max_absolute_composite_points": 24.94
+    },
+    "radius_300m": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 4.581,
+      "max_absolute_composite_points": 21.95
+    },
+    "all_unknown_age_injured_as_children": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 1.633,
+      "max_absolute_composite_points": 15.29
+    }
+  },
+  "point_geometry": {
+    "records": 1950,
+    "max_attribute_vs_geometry_distance_m": 0.0,
+    "note": "2024 GIS point attribute and projection consistency; not present-day entrance verification"
+  }
+}

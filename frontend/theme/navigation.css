@@ -1,0 +1,15 @@
+header{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:10px var(--pad);background:#07090def;border-bottom:1px solid #253643;backdrop-filter:blur(12px)}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);white-space:nowrap;flex-shrink:0}
+.brand:hover{text-decoration:none}
+.brand strong{font-size:19px;letter-spacing:.16em;display:block}
+header nav{display:flex;align-items:center;gap:clamp(12px,2.5vw,38px)}
+header nav a{display:flex;align-items:center;gap:5px;min-height:44px;color:var(--text);font-size:14px;text-transform:uppercase;font-weight:600;white-space:nowrap;border-bottom:1px solid transparent}
+header nav a:hover,header nav a[aria-current=page]{color:var(--cyan);border-bottom-color:var(--cyan);text-decoration:none}
+#count{color:#06151d;background:var(--cyan);padding:2px 6px;border-radius:3px}
+
+.site-footer{padding:24px var(--pad) 14px;background:#050709;border-top:1px solid var(--border)}
+.footer-grid{display:flex;justify-content:space-between;align-items:center;gap:24px;max-width:1800px;margin:auto}
+.footer-grid nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.footer-grid nav a{display:flex;align-items:center;min-height:44px;color:var(--text);font-size:14px}
+.footer-trust{margin:12px auto 0;padding-top:12px;border-top:1px solid var(--border);font-size:14px;color:var(--muted);text-align:center}
+

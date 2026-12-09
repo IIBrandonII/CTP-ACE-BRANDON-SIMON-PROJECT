@@ -1,0 +1,46 @@
+{
+  "lcgms": {
+    "original": "LCGMS_SchoolData_20261205_2053.csv",
+    "original_sha256": "68bedda15beabbf1f89427cd89e3471eb175068a08c57f118f6f54f10ed12b11",
+    "retained_columns": [
+      "ATS System Code",
+      "Location Code",
+      "Location Name",
+      "BEDS Number",
+      "Managed By Name",
+      "Location Category Description",
+      "Grades Final",
+      "Status Description",
+      "Building Code",
+      "Primary Address",
+      "City",
+      "Zip",
+      "Borough Block Lot",
+      "Community District",
+      "Geographical District Code",
+      "Grades"
+    ],
+    "reason": "omit staff and contact fields not required for analysis",
+    "publisher_export_original": "LCGMS_SchoolData_20261205_2053.xls",
+    "publisher_export_original_sha256": "a9f2343b722d91f746ee331d3c6ea966a53cd3f5498fc057be813ecd1935930f",
+    "note": "Publisher file is an HTML table with .xls suffix; converted CSV used for column projection. Original HTML and unneeded contact fields are excluded from release."
+  },
+  "october_2025": {
+    "original": "NYC_Collisions_Crashes_2024-01-01_to_2026-12-05.csv",
+    "original_sha256": "5c5a44ae794540ebc8dcc881df9ca6d9d4071d9b3ff4143c9dc43733474f1bd0",
+    "filter": "2025-10; selected crash columns",
+    "records": 7538
+  },
+  "school_points": {
+    "snapshot": "2024-08-28",
+    "files": {
+      "SchoolPoints_APS_2024_08_28.shp.xml": "0a8d9d7148d07071688217f3065822811e2372d5eb8b3ebc6302b490b5541b91",
+      "SchoolPoints_APS_2024_08_28.shp": "e263adb65a2b6f41fdb2f1a590e6053268faae0e22c2db8e37be215cd67744e0",
+      "SchoolPoints_APS_2024_08_28.dbf": "3511bfd8ee4a3414df202700a7796ab243b871026a5c95816d3355f1617de0eb",
+      "SchoolPoints_APS_2024_08_28.shx": "3bf98cc409889cf4d6b9ad88a836431edd03680623a4a75718ada5f97b58ea49",
+      "SchoolPoints_APS_2024_08_28.prj": "f2e7fb14d55bdd8d6a3bc2c272a48729d8f9d0ad72936e20eae6a9a81c2fccd0",
+      "SchoolPoints_APS_2024_08_28.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    }
+  },
+  "traffic": "Original uploaded monthly extracts; no independent live publisher count query in this run."
+}

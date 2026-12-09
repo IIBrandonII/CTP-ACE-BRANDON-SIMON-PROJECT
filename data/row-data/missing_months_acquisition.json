@@ -1,0 +1,225 @@
+{
+  "project": "GRAVITY",
+  "dataset_id": "f55k-p6yu",
+  "source": "https://data.cityofnewyork.us/resource/f55k-p6yu.json",
+  "filter": "Pedestrian",
+  "fields": [
+    "unique_id",
+    "collision_id",
+    "crash_date",
+    "crash_time",
+    "person_type",
+    "person_age",
+    "person_injury"
+  ],
+  "required_files": 2,
+  "completed_files": 2,
+  "complete": true,
+  "datasets": [
+    {
+      "filename": "persons_2023-02.csv",
+      "source_url": "https://data.cityofnewyork.us/resource/f55k-p6yu.json",
+      "status": "acquired",
+      "start_inclusive": "2023-02-01",
+      "end_exclusive": "2023-03-01",
+      "publisher_count": 689,
+      "downloaded_records": 689,
+      "unique_ids": 689,
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "missing_collision_ids": 0,
+      "missing_or_invalid_ages": 27,
+      "children_under_18_records": 108,
+      "sha256": "9b7532aac8d28eac7da1a2c491378294f47e832dd588cbd1677c16aca6d035f0",
+      "size_bytes": 82181,
+      "weekly_receipts": [
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-02-01",
+          "end_exclusive": "2023-02-08",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 177,
+          "downloaded_count": 177,
+          "downloaded_at": "2026-12-06T08:23:21.918464+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-02-08",
+          "end_exclusive": "2023-02-15",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 197,
+          "downloaded_count": 197,
+          "downloaded_at": "2026-12-06T08:23:48.838848+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-02-15",
+          "end_exclusive": "2023-02-22",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 164,
+          "downloaded_count": 164,
+          "downloaded_at": "2026-12-06T08:24:14.476407+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-02-22",
+          "end_exclusive": "2023-03-01",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 151,
+          "downloaded_count": 151,
+          "downloaded_at": "2026-12-06T08:25:04.652901+00:00"
+        }
+      ],
+      "statistically_validated": false
+    },
+    {
+      "filename": "persons_2023-03.csv",
+      "source_url": "https://data.cityofnewyork.us/resource/f55k-p6yu.json",
+      "status": "acquired",
+      "start_inclusive": "2023-03-01",
+      "end_exclusive": "2023-04-01",
+      "publisher_count": 847,
+      "downloaded_records": 847,
+      "unique_ids": 847,
+      "duplicate_ids": 0,
+      "missing_ids": 0,
+      "missing_collision_ids": 0,
+      "missing_or_invalid_ages": 27,
+      "children_under_18_records": 127,
+      "sha256": "97663b0a167fc9bb17da442f8b6093fec88231f693e2c83825dccd44b9f67070",
+      "size_bytes": 100986,
+      "weekly_receipts": [
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-03-01",
+          "end_exclusive": "2023-03-08",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 179,
+          "downloaded_count": 179,
+          "downloaded_at": "2026-12-06T08:25:47.451293+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-03-08",
+          "end_exclusive": "2023-03-15",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 227,
+          "downloaded_count": 227,
+          "downloaded_at": "2026-12-06T08:26:48.074256+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-03-15",
+          "end_exclusive": "2023-03-22",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 190,
+          "downloaded_count": 190,
+          "downloaded_at": "2026-12-06T08:27:34.031202+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-03-22",
+          "end_exclusive": "2023-03-29",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 176,
+          "downloaded_count": 176,
+          "downloaded_at": "2026-12-06T08:28:59.176221+00:00"
+        },
+        {
+          "dataset_id": "f55k-p6yu",
+          "start_inclusive": "2023-03-29",
+          "end_exclusive": "2023-04-01",
+          "person_type": "Pedestrian",
+          "fields": [
+            "unique_id",
+            "collision_id",
+            "crash_date",
+            "crash_time",
+            "person_type",
+            "person_age",
+            "person_injury"
+          ],
+          "publisher_count": 75,
+          "downloaded_count": 75,
+          "downloaded_at": "2026-12-06T08:29:19.144777+00:00"
+        }
+      ],
+      "statistically_validated": false
+    }
+  ],
+  "failures": [],
+  "statistically_validated": false,
+  "updated_at": "2026-12-06T08:29:21.406810+00:00"
+}

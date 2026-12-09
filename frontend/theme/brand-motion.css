@@ -1,0 +1,17 @@
+/* Header-only metallic cyan identity; responsive typography and reserved orbit region. */
+.masthead-brand-group{position:relative;gap:0}
+header .masthead-brand{gap:0;align-items:center}
+header .masthead-brand img{width:38px;height:38px;flex:none}
+header .brand .wordmark{--wordmark-first:42px;font-size:var(--wordmark-first);letter-spacing:1px;padding:0;margin-left:12px;font-weight:600}
+header .wordmark .wordmark-letter{font-size:calc(var(--wordmark-first) - var(--letter-index) * 1.5px)}
+.wordmark-letter:nth-child(1){--letter-index:0}.wordmark-letter:nth-child(2){--letter-index:1}.wordmark-letter:nth-child(3){--letter-index:2}.wordmark-letter:nth-child(4){--letter-index:3}.wordmark-letter:nth-child(5){--letter-index:4}.wordmark-letter:nth-child(6){--letter-index:5}.wordmark-letter:nth-child(7){--letter-index:6}.wordmark-letter:nth-child(8){--letter-index:7}.wordmark-letter:nth-child(9){--letter-index:8}.wordmark-letter:nth-child(10){--letter-index:9}
+header[data-logo-orbit] .wordmark{padding:32px 4px 32px 24px;margin-left:0}
+header[data-logo-orbit] .masthead-brand{gap:0}
+header[data-logo-orbit]:not([data-motion-paused]) .wordmark-final{animation:refined-wordmark-colors 8s linear infinite}
+@keyframes refined-wordmark-colors{0%,100%{color:#40CBE7}12.5%{color:#A5F3FC}25%{color:#60A5FA}37.5%{color:#B7A1FF}50%{color:#F9A8D4}62.5%{color:#F4D08A}75%{color:#6EE7B7}87.5%{color:#5EEAD4}}
+.logo-motion-toggle{position:absolute;top:100%;left:0;z-index:2;width:auto;height:auto;min-height:44px;min-width:0;padding:8px 12px;border:1px solid var(--border);background:#10161c;color:var(--text);font-size:14px;white-space:nowrap;opacity:0;pointer-events:none}
+.masthead-brand-group:hover .logo-motion-toggle,.masthead-brand-group:focus-within .logo-motion-toggle,.logo-motion-toggle:focus-visible{opacity:1;pointer-events:auto}
+@media(hover:none){.logo-motion-toggle{opacity:1;pointer-events:auto}}
+@media(max-width:1280px){header .brand .wordmark{--wordmark-first:34px;letter-spacing:.7px}header[data-logo-orbit] .wordmark{padding:24px 4px 24px 18px}}
+@media(max-width:480px){header .brand .wordmark{--wordmark-first:27.5px;letter-spacing:.2px;margin-left:8px}header .masthead-brand img{width:28px;height:28px}}
+@media(max-width:350px){header .brand .wordmark{letter-spacing:0;margin-left:6px}header .masthead-brand img{width:24px;height:24px}}

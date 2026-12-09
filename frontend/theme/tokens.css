@@ -1,0 +1,2 @@
+/* Independent obsidian / electric cyan design system. */
+:root{color-scheme:dark;--bg:#080a0d;--surface:#10161c;--border:#344956;--cyan:#40cbe7;--ice:#55ddf3;--text:#e9edf2;--muted:#b1bec9;--pad:clamp(14px,4vw,64px);--ch-gray:#172b39;--ch-border-strong:#53758a;--ch-blue-soft:#0c1824;--ch-text-muted:#137d96;--ch-blue-strong:#40cbe7;--ch-action-a26:#40cbe742;--ch-text-muted-a12:#40cbe71f;--ch-white:#e9edf2;--ch-surface:#10161c;--ch-deep-blue:#e9edf2;--ch-action:#40cbe7;--ch-border:#344956;--ch-text:#e9edf2;font:16px/1.5 Arial,Helvetica,sans-serif;scroll-padding-top:85px}

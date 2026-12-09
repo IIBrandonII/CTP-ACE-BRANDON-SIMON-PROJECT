@@ -1,0 +1,15 @@
+# Observed and regression-tested Python 3.13 Linux serving dependency versions.
+# Direct requirements remain in requirements.txt. No wheel hashes or security assurance.
+# Windows-specific dependencies are resolved separately by pip.
+annotated-doc==0.0.4
+annotated-types==0.8.0
+anyio==4.13.0
+click==8.1.8
+et-xmlfile==2.0.0
+h11==0.16.0
+idna==3.17
+pydantic==2.13.5
+pydantic-core==2.46.5
+starlette==0.50.0
+typing-extensions==4.16.0
+typing-inspection==0.4.4

@@ -1,0 +1,2 @@
+# Curated source snapshot
+Official inputs needed to reproduce the project, as supplied by the user; see acquisition and derivation JSON receipts. Monthly crash/person files are publisher-filtered extracts, not full historical tables. LCGMS is a minimal identity projection. Do not refresh or edit this immutable snapshot in place. No duplicate bulk exports, blank forms or out-of-scope incident workbooks.

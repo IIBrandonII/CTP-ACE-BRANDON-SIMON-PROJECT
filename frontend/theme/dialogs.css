@@ -1,0 +1,38 @@
+/* School detail, evidence and feedback */
+dialog{position:fixed;inset:0 0 0 auto;margin:0;height:100%;max-height:100%;width:min(650px,100%);max-width:100%;padding:20px;background:#0c141c;color:var(--text);border:1px solid #426071;overflow:auto;overscroll-behavior:contain;box-shadow:-15px 0 70px #0009}
+dialog::backdrop{background:#030609b8;backdrop-filter:blur(3px)}
+.drawer-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;position:sticky;top:-20px;background:#0c141c;z-index:5;padding:15px 0;border-bottom:1px solid var(--border)}
+.drawer-head h2{font-size:24px}
+.drawer-head #close{min-width:44px;font-size:22px}
+.evidence-grid,.history-grid,.program-grid,.compass-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+.evidence-grid>div,.history-grid>div,.program-grid>div,.compass-item{padding:12px;border:1px solid var(--border);background:#101d26;min-width:0}
+.research-evidence,.stem-evidence,.evidence-compass,.directory-entry,.research-index{margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.compass-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.compass-count strong,.scorebig{font-size:29px;color:var(--cyan)}
+.compass-count span,.compass-kicker,.program-state{display:block;font-size:14px;color:var(--muted)}
+.compass-list{grid-template-columns:1fr}
+.compass-item{display:flex;gap:12px}
+.compass-index{color:var(--cyan);font-weight:700}
+.school-profile-actions,.comparison-sharing,.family-report-actions{display:flex;flex-wrap:wrap;gap:8px}
+.score,.badge,.tag{border:1px solid var(--border);padding:4px 7px;font-size:14px;border-radius:3px;color:var(--text)}
+.address-candidates{display:flex;flex-direction:column;gap:8px}
+#toast{position:fixed;z-index:100;bottom:20px;left:50%;transform:translateX(-50%);background:#152b38;color:var(--text);border:1px solid var(--cyan);padding:12px 18px;border-radius:5px;max-width:calc(100% - 32px);box-shadow:0 6px 30px #0009}
+#toast:empty{display:none}
+
+
+/* Keep measure labels, values, reporting context and source links independent. */
+.evidence-grid>div,.program-grid>div,.traffic-history>div,.snapshot-counts>div{display:flex;flex-direction:column;align-items:flex-start;gap:6px;overflow-wrap:anywhere;border-radius:var(--radius)}
+.evidence-grid .evidence-label{font-size:14px;line-height:1.4;font-weight:650}
+.evidence-grid .evidence-value{color:var(--cyan);font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.evidence-grid .evidence-context,.traffic-history small{color:var(--muted);font-size:14px;line-height:1.5}
+.evidence-grid .evidence-source-link{margin-top:auto;padding-block:3px;line-height:1.4;display:block;max-width:100%}
+.traffic-history,.snapshot-counts{grid-template-columns:repeat(3,minmax(0,1fr))}
+.traffic-history .history-year{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.traffic-history .history-count{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.traffic-history .history-count strong,.snapshot-counts strong{font-size:24px;line-height:1.2;color:var(--cyan);font-variant-numeric:tabular-nums}
+.traffic-history .history-count span,.snapshot-counts span{font-size:14px;line-height:1.4}
+.traffic-history small b{color:var(--text);font-variant-numeric:tabular-nums}
+.compass-count{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.drawer-head>div{min-width:0;overflow-wrap:anywhere}
+.drawer-head #close{flex:none}
+@media(max-width:480px){.traffic-history,.snapshot-counts{grid-template-columns:1fr}.traffic-history .history-count{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:6px}}

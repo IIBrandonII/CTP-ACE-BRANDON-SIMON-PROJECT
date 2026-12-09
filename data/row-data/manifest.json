@@ -1,0 +1,461 @@
+{
+  "school_locations": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "school_locations": {
+        "file": "school_locations.csv",
+        "sha256": "7940d0b0720761199f5dc677a5de65f1c51033b4a55a80e1ad0b3c16dca91f99"
+      }
+    }
+  },
+  "collisions": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "collisions_2023-01": {
+        "file": "collisions_2023-01.csv",
+        "sha256": "a86764b55a00857bcad4b84d99ab82c6aee9ad12d454a05eb457137e34337b2b"
+      },
+      "collisions_2023-02": {
+        "file": "collisions_2023-02.csv",
+        "sha256": "d84ea00ad7eacdcc008ec9c07f7754576cc0ef78c30e3c9253d32d3a4d0b8969"
+      },
+      "collisions_2023-03": {
+        "file": "collisions_2023-03.csv",
+        "sha256": "b9ab02df82fac8d1c9bb5813fd61b7da026163a39bc60acc3bfcb80fced802bb"
+      },
+      "collisions_2023-04": {
+        "file": "collisions_2023-04.csv",
+        "sha256": "3f5af09af63afec02bbdc4f4fc2b74874f1b91ba750aff74fbcf4f205669bcff"
+      },
+      "collisions_2023-05": {
+        "file": "collisions_2023-05.csv",
+        "sha256": "e249dd20a57af88f630a9625bbac909a2521f9d733d08b92075ac3d53b777f05"
+      },
+      "collisions_2023-06": {
+        "file": "collisions_2023-06.csv",
+        "sha256": "e472e2aa043c0b7fe29fcbe88d83f71f41a8f5489a9292f09cbf773be6513267"
+      },
+      "collisions_2023-07": {
+        "file": "collisions_2023-07.csv",
+        "sha256": "57b550680c81ce19f4b032e42a8d7e565e2055ffc9056f89885c41253dbea4e6"
+      },
+      "collisions_2023-08": {
+        "file": "collisions_2023-08.csv",
+        "sha256": "c89314f743a704b7afb606992ec474965379cb457f53deab96acff60d52728a3"
+      },
+      "collisions_2023-09": {
+        "file": "collisions_2023-09.csv",
+        "sha256": "a43a7d5cada13020bafb3c1fab3c9240ddff5bd1369e15bafb2907a2412f31a4"
+      },
+      "collisions_2023-10": {
+        "file": "collisions_2023-10.csv",
+        "sha256": "e264d87b8547fd57a17b7e4fcc472ff7f74b58583f8f2fc0f210641794d305a2"
+      },
+      "collisions_2023-11": {
+        "file": "collisions_2023-11.csv",
+        "sha256": "a553c15e6f410b1822043af5d7687f5595a9c12d97a28c1e9d39996f3b30e9b4"
+      },
+      "collisions_2023-12": {
+        "file": "collisions_2023-12.csv",
+        "sha256": "a14462ce14270eb1880ac1861f13cb30d83b342570da891810391790bc0dc75e"
+      },
+      "collisions_2024-01": {
+        "file": "collisions_2024-01.csv",
+        "sha256": "0e9c5736f9754f6b84a32cdb18e40257a0786ff8984bdad9137d72f314d3cbc0"
+      },
+      "collisions_2024-02": {
+        "file": "collisions_2024-02.csv",
+        "sha256": "05981d033117d67ec86673863a4e47aa0db65d5f2f253f22bfc636a8c695d9a4"
+      },
+      "collisions_2024-03": {
+        "file": "collisions_2024-03.csv",
+        "sha256": "f0431aeb52ac3301344348103969d70689bbcbc7bbc495bea685e0ba238e0d5e"
+      },
+      "collisions_2024-04": {
+        "file": "collisions_2024-04.csv",
+        "sha256": "b688b688d73aec4e655c72c5df96132049fdd4dcf026c9d2f6acda9cfe90aa44"
+      },
+      "collisions_2024-05": {
+        "file": "collisions_2024-05.csv",
+        "sha256": "4d732926bd5502243a3fb508f178e8fedb20ffecf969d04756b0e288d795deb9"
+      },
+      "collisions_2024-06": {
+        "file": "collisions_2024-06.csv",
+        "sha256": "c43db86a2079297f43304144539a88967179ef1a91642b89322e680d7acb668f"
+      },
+      "collisions_2024-07": {
+        "file": "collisions_2024-07.csv",
+        "sha256": "75dedc3c4300333523c5cb2ffa535700511c93e40d6ded6b7a6f7f55c6777172"
+      },
+      "collisions_2024-08": {
+        "file": "collisions_2024-08.csv",
+        "sha256": "469d66cf70dddcdd49529b7e62d32ecc072f1b093b4823ca5e3ecf442bd68e71"
+      },
+      "collisions_2024-09": {
+        "file": "collisions_2024-09.csv",
+        "sha256": "591a9d2603a514cfebb7a3dc855e25b44f55b093c798df93bad4896652f687fc"
+      },
+      "collisions_2024-10": {
+        "file": "collisions_2024-10.csv",
+        "sha256": "7168c60c38e1e89b9586a1cb2acf3eb5f4f8bf699c82fb061faf3be317af79f4"
+      },
+      "collisions_2024-11": {
+        "file": "collisions_2024-11.csv",
+        "sha256": "6662b9aaf71d8587e399c2e3df2b28d92108c43c91e3f1ba2670f07194cde77d"
+      },
+      "collisions_2024-12": {
+        "file": "collisions_2024-12.csv",
+        "sha256": "333b9a69aa74c91ec869539375e0f1cd3f8b190142ce3008de3fa74d8cae42f6"
+      },
+      "collisions_2025-01": {
+        "file": "collisions_2025-01.csv",
+        "sha256": "f98f80d9e84d182d5ab8dbb82b0530138b1ab1ab3c51210d16df5331be6e8aea"
+      },
+      "collisions_2025-02": {
+        "file": "collisions_2025-02.csv",
+        "sha256": "862758b52b3ee48fa6e8759642b0b419fb03f8592ce61889d7e6465531dc49c5"
+      },
+      "collisions_2025-03": {
+        "file": "collisions_2025-03.csv",
+        "sha256": "eec749608aa7e2883d1a0bfc6fea94bd7c3b40adfa52a77f1c761ff8b1c71112"
+      },
+      "collisions_2025-04": {
+        "file": "collisions_2025-04.csv",
+        "sha256": "9bb6ec433518658c58b322bd0dfd8f343b918adb74c70c66f410e9477ca0c614"
+      },
+      "collisions_2025-05": {
+        "file": "collisions_2025-05.csv",
+        "sha256": "0a72d62e3b674b85a7f312654cdc3bdbb117fb4e2407435fa42a9b405814fb1c"
+      },
+      "collisions_2025-06": {
+        "file": "collisions_2025-06.csv",
+        "sha256": "e05ee2ad2c3b3c925ff8d5e3e5e417d90a70efc05bbe1907f44222c5f417a82e"
+      },
+      "collisions_2025-07": {
+        "file": "collisions_2025-07.csv",
+        "sha256": "0403b5ba62be317f13028ebd84e35de97e412615526d429eac2c0351e0f8ac42"
+      },
+      "collisions_2025-08": {
+        "file": "collisions_2025-08.csv",
+        "sha256": "e69345d747a3634628f23687e442a5c952249076bfa8ae03ceb74111f7a230e6"
+      },
+      "collisions_2025-09": {
+        "file": "collisions_2025-09.csv",
+        "sha256": "9b7678d10046641c864780edfcc56a0b38d0291f15c4762a194653d6aa7b58f8"
+      },
+      "collisions_2025-10": {
+        "file": "collisions_2025-10.csv",
+        "sha256": "0347fc500721abfa94cbb580f634979adff8fe177fdb18d80e2342e63e0c85ac"
+      },
+      "collisions_2025-11": {
+        "file": "collisions_2025-11.csv",
+        "sha256": "54e9568b4adad9eb72f3857eb2bddf1b1564530c7f82c4cb564c56e09d085ca8"
+      },
+      "collisions_2025-12": {
+        "file": "collisions_2025-12.csv",
+        "sha256": "a64f15f7c437ce199ecf759e1a4b1ebc91dfac29b1e87540d45dd6d5aaa81eef"
+      }
+    }
+  },
+  "persons": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "persons_2023-01": {
+        "file": "persons_2023-01.csv",
+        "sha256": "3fe325a4c1065b3d31c88c9b341559b3e0392d54202d8b846d238fc1dc3d8e30"
+      },
+      "persons_2023-02": {
+        "file": "persons_2023-02.csv",
+        "sha256": "9b7532aac8d28eac7da1a2c491378294f47e832dd588cbd1677c16aca6d035f0"
+      },
+      "persons_2023-03": {
+        "file": "persons_2023-03.csv",
+        "sha256": "97663b0a167fc9bb17da442f8b6093fec88231f693e2c83825dccd44b9f67070"
+      },
+      "persons_2023-04": {
+        "file": "persons_2023-04.csv",
+        "sha256": "7fa64496ae6cb9ead4216dba7aa9b14b36d1ce1086e8af801c6d1c953e7aa3cc"
+      },
+      "persons_2023-05": {
+        "file": "persons_2023-05.csv",
+        "sha256": "23c28ea4f8625fb133c2afb6035445287823b2ab57ce100d58dd2061c10da559"
+      },
+      "persons_2023-06": {
+        "file": "persons_2023-06.csv",
+        "sha256": "f4a0c5178f7853722340c619cf449536f9e192987ee59cf643400b1ed4b876d3"
+      },
+      "persons_2023-07": {
+        "file": "persons_2023-07.csv",
+        "sha256": "85ea5c8fcb3e3ad4d68749a160a2352889cd4f873b11478cb42b0e473a55dc78"
+      },
+      "persons_2023-08": {
+        "file": "persons_2023-08.csv",
+        "sha256": "c8ae8595a09a73e5f7cc7b15475295d7668d2ca00917659c2969068e42ca1675"
+      },
+      "persons_2023-09": {
+        "file": "persons_2023-09.csv",
+        "sha256": "040b05eb30434295534eceff6f24b2a81ae88f17a3ce277daa1d83d94e278062"
+      },
+      "persons_2023-10": {
+        "file": "persons_2023-10.csv",
+        "sha256": "8dcbfc1bfd40dd19b3e40a39217b86797b65021b947f56b475779618ba7ccac7"
+      },
+      "persons_2023-11": {
+        "file": "persons_2023-11.csv",
+        "sha256": "bf74d645e0e9ac6e15ae63c0f442ecbe7fce367a51eb79df6f695c8334eaeaee"
+      },
+      "persons_2023-12": {
+        "file": "persons_2023-12.csv",
+        "sha256": "65ee1e765479f313a6e8de47f48df909b6698f1ba91529b5bc31651a64057715"
+      },
+      "persons_2024-01": {
+        "file": "persons_2024-01.csv",
+        "sha256": "0a3c116b7d00feab3237bb205cf7b2a43f77ffb9d066aa711f7d2412da733097"
+      },
+      "persons_2024-02": {
+        "file": "persons_2024-02.csv",
+        "sha256": "b8e105004074b2e87c76a178826774c35737331457e5e4958cfb139637aea50c"
+      },
+      "persons_2024-03": {
+        "file": "persons_2024-03.csv",
+        "sha256": "ff061458a0d86c635c4ffc83ff3c06002b8a0c221ce17dd350eafa3db9e953ee"
+      },
+      "persons_2024-04": {
+        "file": "persons_2024-04.csv",
+        "sha256": "454769792cb8fb3636a0e93ea9ddb2b421819cfa5568f34a379053fc166e587b"
+      },
+      "persons_2024-05": {
+        "file": "persons_2024-05.csv",
+        "sha256": "1aa3b657de50be703956983b972c9ce344932e3c6a457eae74f520a010241fb8"
+      },
+      "persons_2024-06": {
+        "file": "persons_2024-06.csv",
+        "sha256": "0f8ab9ec1689b44caafec766a67e78abf310ddac969d13b88d2b1c2043cd19fb"
+      },
+      "persons_2024-07": {
+        "file": "persons_2024-07.csv",
+        "sha256": "4be082fffeeac2fdd993d0223bb814b96e06c323092976fc3f2fe62104c051a2"
+      },
+      "persons_2024-08": {
+        "file": "persons_2024-08.csv",
+        "sha256": "840d42ffb6edc906b1519c7269e55dede135df88148390746fe83e253c8c6f9c"
+      },
+      "persons_2024-09": {
+        "file": "persons_2024-09.csv",
+        "sha256": "d60896e9964874aad1be677fbdebe9184d61ae2052fe3ab4ed7314eb059d74eb"
+      },
+      "persons_2024-10": {
+        "file": "persons_2024-10.csv",
+        "sha256": "f8824b2f7c95892f7498a732cf65ea1468a09f3644fff10af803d66fbcf7126e"
+      },
+      "persons_2024-11": {
+        "file": "persons_2024-11.csv",
+        "sha256": "5f4d5448455591693bea2429f749972039fe3da77715205e9147a9085ee767ab"
+      },
+      "persons_2024-12": {
+        "file": "persons_2024-12.csv",
+        "sha256": "e95081319e3453b0212f5a1dccda6f50d181f7d38f797f1100b7e37052899a54"
+      },
+      "persons_2025-01": {
+        "file": "persons_2025-01.csv",
+        "sha256": "e98a7a87850c227b07a33ad4cb8007f0e4328b97a790f2f8192c8d4eb98cf79e"
+      },
+      "persons_2025-02": {
+        "file": "persons_2025-02.csv",
+        "sha256": "3fbbf651a438e6fa26e07b1823aae5a5c340f66b082f5be11589816c1847be6e"
+      },
+      "persons_2025-03": {
+        "file": "persons_2025-03.csv",
+        "sha256": "5c1556d53e426cbcfa272255018e21e8b73892b8aad8260d38ed6d14b3eb22c4"
+      },
+      "persons_2025-04": {
+        "file": "persons_2025-04.csv",
+        "sha256": "d58ecb814ee41d38ff3c5941060ce559523917d07ea3f2e25c685050330a8d6e"
+      },
+      "persons_2025-05": {
+        "file": "persons_2025-05.csv",
+        "sha256": "e5208e8b29ad089b3c85aefab2dca39419ce9d0d64d92281b9cee07f10e3b087"
+      },
+      "persons_2025-06": {
+        "file": "persons_2025-06.csv",
+        "sha256": "e394542aa38ae46896bc3045b9ca5e8c73b06960dbb2812181369290639b0ee6"
+      },
+      "persons_2025-07": {
+        "file": "persons_2025-07.csv",
+        "sha256": "2a8c93525559fa73bb9f9a29cba3591533089febcc78525eef56a0a1b05fb718"
+      },
+      "persons_2025-08": {
+        "file": "persons_2025-08.csv",
+        "sha256": "75d900bedc8de768bc2a05055e754acf4c7905eff723599676236459874d047d"
+      },
+      "persons_2025-09": {
+        "file": "persons_2025-09.csv",
+        "sha256": "ebed53aafb44f098113d776a302dd64e824d2c15302c869f07792bfde4357499"
+      },
+      "persons_2025-10": {
+        "file": "persons_2025-10.csv",
+        "sha256": "4111daf7ec80725c97fd057453c03ebdba9c1568c1fafc721084a4d8961e6777"
+      },
+      "persons_2025-11": {
+        "file": "persons_2025-11.csv",
+        "sha256": "c2d7b74bd4ad0ee9f15b25b0b24b7652cf82e0d816f33514743314470274e455"
+      },
+      "persons_2025-12": {
+        "file": "persons_2025-12.csv",
+        "sha256": "12c8f1d669fc8d22494170eba5a80c927fb0ad44c43574eabc74d9e10c8aef0c"
+      }
+    }
+  },
+  "ssec": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "school-safety-and-educational-climate-2022-2023-new-york-city": {
+        "file": "school-safety-and-educational-climate-2022-2023-new-york-city.xlsx",
+        "sha256": "9c691989eaa10f45d085c06fb69fa272bd3e75bebcc3999d168a7e0ac3df7202"
+      },
+      "school-safety-and-educational-climate-2023-2024-new-york-city": {
+        "file": "school-safety-and-educational-climate-2023-2024-new-york-city.xlsx",
+        "sha256": "cd20a4a2b3e0d0817879a22c5084628121022d08ba56818717dc4e2e2c451a6c"
+      },
+      "school-safety-and-educational-climate-2024-2025-new-york-city": {
+        "file": "school-safety-and-educational-climate-2024-2025-new-york-city.xlsx",
+        "sha256": "a225976d9b8e724ee9ba7caa9fda72b8c420b39ce11f48ba60e181d68e27d417"
+      }
+    }
+  },
+  "cafeteria": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "school_cafeteria_inspections.csv": {
+        "file": "school_cafeteria_inspections.csv",
+        "sha256": "01049baf578fa222553a522efc2b7436af5ee2c49d95d5339de1e0e9e8143a0f",
+        "url": "https://data.cityofnewyork.us/api/v3/views/5ery-qagt/export.csv?accessType=DOWNLOAD"
+      }
+    }
+  },
+  "air": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "nyc_air_quality.csv": {
+        "file": "nyc_air_quality.csv",
+        "sha256": "1ec7f204f4594e57506302ef7c6b8c706eaf4b2e7589501f21a57ee4f2121c22",
+        "url": "https://data.cityofnewyork.us/api/v3/views/c3uy-2p5r/export.csv?accessType=DOWNLOAD"
+      }
+    }
+  },
+  "districts": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "school_district_boundaries.geojson": {
+        "file": "school_district_boundaries.geojson",
+        "sha256": "a303f0b442215b297b99ba27120ca00483bb4653010708b4aad7d7e1391b11e4",
+        "url": "https://data.cityofnewyork.us/resource/8ugf-3d8u.geojson?$limit=50000"
+      }
+    }
+  },
+  "elementary_zones": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "elementary_school_zones_2024_2025.geojson": {
+        "file": "elementary_school_zones_2024_2025.geojson",
+        "sha256": "e6f95fefa26d04dd5abb92cf50f5f452a10578354a6173dc5c7e2ac152ad7ac2",
+        "url": "https://data.cityofnewyork.us/resource/cmjf-yawu.geojson?$limit=50000"
+      }
+    }
+  },
+  "middle_zones": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "middle_school_zones_2024_2025.geojson": {
+        "file": "middle_school_zones_2024_2025.geojson",
+        "sha256": "543783278ff810b3de5598c5485c17fb18828d2b26c2583a6929b6ac002a64d3",
+        "url": "https://data.cityofnewyork.us/resource/t26j-jbq7.geojson?$limit=50000"
+      }
+    }
+  },
+  "zip_areas": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "zip_code_boundaries.geojson": {
+        "file": "zip_code_boundaries.geojson",
+        "sha256": "74502fac9d4ba367d35273fa32e4e536ab453fc789ea9963154e4b574d83ec99",
+        "url": "https://data.cityofnewyork.us/resource/35j5-n34v.geojson?$limit=50000"
+      }
+    }
+  },
+  "neighborhoods": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "neighborhood_boundaries.geojson": {
+        "file": "neighborhood_boundaries.geojson",
+        "sha256": "6d8f5ee8654ad1ffd6ea3975d50287102b2e98375c641bcd9dc23705a82edfc8",
+        "url": "https://data.cityofnewyork.us/resource/9nt8-h7nd.geojson?$limit=50000"
+      }
+    }
+  },
+  "sca": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "sca_inspections.csv": {
+        "file": "sca_inspections.csv",
+        "sha256": "10f421ddb2d8c326dd56511250ee94fe45985d94db8e1a4b000c6ed6d9be4ec6",
+        "url": "https://data.cityofnewyork.us/api/v3/views/n4tc-j6kh/export.csv?accessType=DOWNLOAD"
+      }
+    }
+  },
+  "survey": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "guardian": {
+        "file": "school_survey_guardian_2026.xlsx",
+        "sha256": "a53cfece9c20be0123c592679e8a5b3985b4e5ec10f03575d1911bf528b37885",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-guardian.xlsx"
+      },
+      "student": {
+        "file": "school_survey_student_2026.xlsx",
+        "sha256": "3185e1e7e4ba9c0de4fd7b7c9e91b7c11f15f6f8ecaac14cd199a582efdadf8e",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-student.xlsx"
+      },
+      "teacher": {
+        "file": "school_survey_teacher_2026.xlsx",
+        "sha256": "205cdbbcff8c323f2b07345fea70a4740b58a10d1a0fc2f390b42eea35808a29",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-teacher.xlsx"
+      }
+    }
+  },
+  "enrollment": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "demographic_snapshot": {
+        "file": "demographic_enrollment_2021_2026.xlsx",
+        "sha256": "d7759afaf3e1cd821a512f84a23fae6b70aa818f116ee2fc56e18a7bcfcb69f2",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/demographic-snapshot-2021-22-to-2025-26-public.xlsx"
+      }
+    }
+  },
+  "directory": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "elementary_2026": {
+        "file": "elementary_school_directory_2026.xlsx",
+        "sha256": "4651df8ef28116eb2ee1f6314e890111db13b2a968b861d2a751b2ca71214407",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/ose/fall-2026---es-directory-data-wgo.xlsx"
+      },
+      "middle_2026": {
+        "file": "middle_school_directory_2026.xlsx",
+        "sha256": "8d7571d0e55f1a7fd6304d3de5560b3643815672133212da6ee1a4eeea70aa13",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/ose/fall-2026---ms-directory-data-wgo.xlsx"
+      }
+    }
+  },
+  "quality": {
+    "status": "downloaded; not normalized or verified",
+    "files": {
+      "quality_2024_25": {
+        "file": "school_quality_reports_2024_2025.xlsx",
+        "sha256": "df2e7d96552c86f51b4ca7d1146cb3e949ce386bb7ef752bf33e6e616ff84cb5",
+        "url": "https://infohub.nyced.org/docs/default-source/default-document-library/202425-ems-sqr-results.xlsx"
+      }
+    }
+  }
+}

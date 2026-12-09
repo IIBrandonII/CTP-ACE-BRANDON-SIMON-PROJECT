@@ -1,0 +1,159 @@
+[
+  {
+    "id": "school_locations",
+    "name": "NYCPS LCGMS School Information Report",
+    "url": "https://infohub.nyced.org/in-our-schools/operations/lcgms",
+    "format": "manual",
+    "role": "Reviewed district school identity, addresses and grade coverage; reconcile with directory and point records.",
+    "review_note": "Publisher supplies a report spreadsheet, not a confirmed Socrata row API. Run the current report and review school type, DBN, grade range and coordinates. The legacy NYC Open Data catalog was last updated November 26, 2024. The report-generation page still requires operator export; no guessed file URL."
+  },
+  {
+    "id": "collisions",
+    "name": "NYPD Motor Vehicle Collisions \u2013 Crashes",
+    "url": "https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Crashes/h9gi-nx95/data",
+    "dataset": "h9gi-nx95",
+    "format": "json",
+    "where": "crash_date >= '2023-01-01T00:00:00' AND crash_date < '2026-01-01T00:00:00'",
+    "order": "collision_id",
+    "role": "Three complete calendar years; traffic and pedestrian injury evidence (age not established by crash-level data)",
+    "cursor": "collision_id"
+  },
+  {
+    "id": "persons",
+    "name": "NYPD Motor Vehicle Collisions \u2013 Person",
+    "url": "https://data.cityofnewyork.us/Public-Safety/Motor-Vehicle-Collisions-Person/f55k-p6yu",
+    "dataset": "f55k-p6yu",
+    "format": "json",
+    "where": "crash_date >= '2023-01-01T00:00:00' AND crash_date < '2026-01-01T00:00:00' AND person_type = 'Pedestrian'",
+    "role": "Age and pedestrian type; join by collision_id; verify schema and eligibility; acquire only necessary fields and pedestrian rows",
+    "order": "unique_id",
+    "select": "unique_id,collision_id,crash_date,person_type,person_injury,person_age",
+    "cursor": "unique_id"
+  },
+  {
+    "id": "cafeteria",
+    "name": "DOHMH School Cafeteria Inspections (2020-Present)",
+    "url": "https://data.cityofnewyork.us/Health/DOHMH-School-Cafeteria-Inspections-2020-Present-/5ery-qagt",
+    "dataset": "5ery-qagt",
+    "format": "json",
+    "role": "Inspection-level sanitation; deduplicate violations and resolve shared cafeterias"
+  },
+  {
+    "id": "air",
+    "name": "NYC Air Quality and Health Impacts",
+    "url": "https://data.cityofnewyork.us/Environment/Air-Quality/c3uy-2p5r/about_data",
+    "dataset": "c3uy-2p5r",
+    "format": "json",
+    "role": "Area-level environmental proxy, not individual exposure"
+  },
+  {
+    "id": "districts",
+    "name": "NYC School Districts",
+    "url": "https://data.cityofnewyork.us/City-Government/School-Districts/8ugf-3d8u",
+    "dataset": "8ugf-3d8u",
+    "format": "geojson",
+    "role": "District boundaries, not attendance zones",
+    "review_note": "Publisher catalog updated November 2, 2026. Districts are not attendance zones."
+  },
+  {
+    "id": "elementary_zones",
+    "name": "Elementary school zones 2024\u201325",
+    "url": "https://data.cityofnewyork.us/Education/School-Zones-2024-2025-Elementary-School-/cmjf-yawu",
+    "dataset": "cmjf-yawu",
+    "format": "geojson",
+    "role": "Historical zone boundaries; verify current admissions separately"
+  },
+  {
+    "id": "middle_zones",
+    "name": "Middle school zones 2024\u201325",
+    "url": "https://data.cityofnewyork.us/Education/School-Zones-2024-2025-Middle-School-/t26j-jbq7",
+    "dataset": "t26j-jbq7",
+    "format": "geojson",
+    "role": "Historical middle school zones"
+  },
+  {
+    "id": "zip_areas",
+    "name": "ZIP Code Tabulation Areas",
+    "url": "https://data.cityofnewyork.us/City-Government/ZIP-Code-Tabulation-Areas/35j5-n34v",
+    "dataset": "35j5-n34v",
+    "format": "geojson",
+    "role": "Statistical ZIP geography, not admissions eligibility"
+  },
+  {
+    "id": "neighborhoods",
+    "name": "2020 Neighborhood Tabulation Areas",
+    "url": "https://data.cityofnewyork.us/City-Government/2020-Neighborhood-Tabulation-Areas-NTAs-/9nt8-h7nd",
+    "dataset": "9nt8-h7nd",
+    "format": "geojson",
+    "role": "Area-level geographic context"
+  },
+  {
+    "id": "ssec",
+    "name": "NYSED SSEC incident data",
+    "url": "https://www.nysed.gov/student-support-services/school-safety-and-educational-climate-ssec-incident-data",
+    "format": "manual",
+    "role": "School violence and bullying; BEDS/DBN crosswalk and enrollment denominator required",
+    "review_note": "NYSED lists 2024\u201325 NYC results. Select the NYC workbook and review definitions.",
+    "discover": {
+      "label": "NYC 2024-25",
+      "period": "2024\u201325",
+      "hosts": [
+        "www.nysed.gov",
+        "nysed.gov"
+      ]
+    }
+  },
+  {
+    "id": "survey",
+    "name": "NYC School Survey",
+    "url": "https://infohub.nyced.org/reports/students-and-schools/school-quality/nyc-school-survey",
+    "format": "manual",
+    "role": "Perceived safety, instrument-specific; 2026 student survey new baseline",
+    "downloads": {
+      "guardian": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-guardian.xlsx",
+      "student": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-student.xlsx",
+      "teacher": "https://infohub.nyced.org/docs/default-source/default-document-library/2026-public-data-file-teacher.xlsx"
+    },
+    "review_note": "NYCPS lists 2026 survey files; student respondents are in grades 6\u201312. Do not infer K\u20135 student survey responses."
+  },
+  {
+    "id": "enrollment",
+    "name": "NYC Demographic Snapshot",
+    "url": "https://infohub.nyced.org/reports/students-and-schools/school-quality/information-and-data-overview",
+    "format": "manual",
+    "role": "Enrollment denominators and grade coverage",
+    "downloads": {
+      "demographic_snapshot": "https://infohub.nyced.org/docs/default-source/default-document-library/demographic-snapshot-2021-22-to-2025-26-public.xlsx"
+    }
+  },
+  {
+    "id": "directory",
+    "name": "NYC Elementary and Middle School Directory Data",
+    "url": "https://infohub.nyced.org/reports/admissions-and-enrollment/directory-data",
+    "format": "manual",
+    "role": "Admissions and STEM leads, confirm offerings independently",
+    "downloads": {
+      "elementary_2026": "https://infohub.nyced.org/docs/default-source/default-document-library/ose/fall-2026---es-directory-data-wgo.xlsx",
+      "middle_2026": "https://infohub.nyced.org/docs/default-source/default-document-library/ose/fall-2026---ms-directory-data-wgo.xlsx"
+    }
+  },
+  {
+    "id": "quality",
+    "name": "School Quality Reports Citywide Results",
+    "url": "https://infohub.nyced.org/reports/students-and-schools/school-quality/school-quality-reports-and-resources/school-quality-reports-citywide-results",
+    "format": "manual",
+    "role": "Survey and school context, historical comparisons",
+    "downloads": {
+      "quality_2024_25": "https://infohub.nyced.org/docs/default-source/default-document-library/202425-ems-sqr-results.xlsx"
+    },
+    "review_note": "Official archived elementary/middle workbook, 2024\u201325; do not treat as current admissions or verified safety data."
+  },
+  {
+    "id": "sca",
+    "name": "SCA Inspections Requested",
+    "url": "https://data.cityofnewyork.us/Education/Inspections-Requested/n4tc-j6kh",
+    "dataset": "n4tc-j6kh",
+    "format": "json",
+    "role": "Supplementary facilities evidence; requests are not hazards"
+  }
+]

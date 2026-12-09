@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite3
+*.db
+.env
+*.part
+*.tmp
+# Generated local QA output; release bundles are checked in and reproducible.
+/artifacts/qa/

@@ -1,0 +1,1 @@
+"""Scholytics application package."""

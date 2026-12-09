@@ -1,0 +1,17 @@
+services:
+  scholytics:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      SCHOLYTICS_MODE: evidence
+      SCHOLYTICS_DB: /var/lib/scholytics/evidence.sqlite3
+    volumes:
+      - scholytics-data:/var/lib/scholytics
+    init: true
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs: ["/tmp"]
+    restart: unless-stopped
+volumes:
+  scholytics-data:

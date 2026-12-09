@@ -1,0 +1,618 @@
+{
+  "rows": 1394,
+  "distributions": {
+    "child": {
+      "n": 1394,
+      "missing": 0,
+      "mean": 1.467,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "1": 8.0
+      }
+    },
+    "incidents": {
+      "n": 1381,
+      "missing": 13,
+      "mean": 2.4694,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.3279,
+        "0.5": 1.3774,
+        "0.75": 3.2587,
+        "1": 27.9762
+      }
+    },
+    "cafeteria": {
+      "n": 1165,
+      "missing": 229,
+      "mean": 1.3896,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.5,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "1": 6.0
+      }
+    },
+    "traffic": {
+      "n": 1394,
+      "missing": 0,
+      "mean": 71.6679,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 38.0,
+        "0.5": 65.0,
+        "0.75": 97.75,
+        "1": 393.0
+      }
+    },
+    "air": {
+      "n": 1393,
+      "missing": 1,
+      "mean": 6.5197,
+      "quantiles": {
+        "0": 5.2645,
+        "0.25": 6.1195,
+        "0.5": 6.4647,
+        "0.75": 6.8033,
+        "1": 10.4534
+      }
+    },
+    "perception": {
+      "n": 1214,
+      "missing": 180,
+      "mean": 97.4926,
+      "quantiles": {
+        "0": 76.0,
+        "0.25": 97.0,
+        "0.5": 98.0,
+        "0.75": 99.0,
+        "1": 100.0
+      }
+    }
+  },
+  "coverage_by_borough": {
+    "Bronx": {
+      "schools": 334,
+      "complete": 233,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 6,
+        "cafeteria": 77,
+        "traffic": 0,
+        "air": 0,
+        "perception": 47
+      }
+    },
+    "Brooklyn": {
+      "schools": 439,
+      "complete": 335,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 2,
+        "cafeteria": 69,
+        "traffic": 0,
+        "air": 0,
+        "perception": 73
+      }
+    },
+    "Manhattan": {
+      "schools": 232,
+      "complete": 176,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 2,
+        "cafeteria": 48,
+        "traffic": 0,
+        "air": 0,
+        "perception": 29
+      }
+    },
+    "Queens": {
+      "schools": 315,
+      "complete": 272,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 2,
+        "cafeteria": 27,
+        "traffic": 0,
+        "air": 1,
+        "perception": 23
+      }
+    },
+    "Staten Island": {
+      "schools": 74,
+      "complete": 60,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 8,
+        "traffic": 0,
+        "air": 0,
+        "perception": 8
+      }
+    }
+  },
+  "coverage_by_grade_range": {
+    "0-0": {
+      "schools": 4,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 4,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 4
+      }
+    },
+    "0-1": {
+      "schools": 3,
+      "complete": 2,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "0-10": {
+      "schools": 2,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "0-11": {
+      "schools": 1,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "0-12": {
+      "schools": 59,
+      "complete": 23,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 27,
+        "traffic": 0,
+        "air": 0,
+        "perception": 20
+      }
+    },
+    "0-2": {
+      "schools": 10,
+      "complete": 7,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 3,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "0-3": {
+      "schools": 3,
+      "complete": 2,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "0-4": {
+      "schools": 21,
+      "complete": 4,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 2,
+        "cafeteria": 13,
+        "traffic": 0,
+        "air": 0,
+        "perception": 16
+      }
+    },
+    "0-5": {
+      "schools": 656,
+      "complete": 602,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 40,
+        "traffic": 0,
+        "air": 1,
+        "perception": 21
+      }
+    },
+    "0-6": {
+      "schools": 15,
+      "complete": 9,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 6,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "0-7": {
+      "schools": 6,
+      "complete": 2,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 4,
+        "traffic": 0,
+        "air": 0,
+        "perception": 3
+      }
+    },
+    "0-8": {
+      "schools": 224,
+      "complete": 130,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 3,
+        "cafeteria": 75,
+        "traffic": 0,
+        "air": 0,
+        "perception": 55
+      }
+    },
+    "0-9": {
+      "schools": 10,
+      "complete": 2,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 7,
+        "traffic": 0,
+        "air": 0,
+        "perception": 5
+      }
+    },
+    "1-4": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "2-5": {
+      "schools": 1,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "2-6": {
+      "schools": 1,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "2-8": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "3-8": {
+      "schools": 1,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "4-11": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "4-8": {
+      "schools": 2,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "5-12": {
+      "schools": 3,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 2,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "5-7": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "5-8": {
+      "schools": 5,
+      "complete": 3,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 2,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "5-9": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "6-10": {
+      "schools": 2,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "6-12": {
+      "schools": 96,
+      "complete": 60,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 20,
+        "traffic": 0,
+        "air": 0,
+        "perception": 23
+      }
+    },
+    "6-8": {
+      "schools": 255,
+      "complete": 218,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 19,
+        "traffic": 0,
+        "air": 0,
+        "perception": 19
+      }
+    },
+    "6-9": {
+      "schools": 4,
+      "complete": 3,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "7-12": {
+      "schools": 1,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 0,
+        "traffic": 0,
+        "air": 0,
+        "perception": 0
+      }
+    },
+    "8-12": {
+      "schools": 3,
+      "complete": 1,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 2
+      }
+    },
+    "8-8": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 0,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    }
+  },
+  "coverage_by_sector": {
+    "charter": {
+      "schools": 212,
+      "complete": 22,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 8,
+        "cafeteria": 173,
+        "traffic": 0,
+        "air": 1,
+        "perception": 101
+      }
+    },
+    "private": {
+      "schools": 1,
+      "complete": 0,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 1,
+        "cafeteria": 1,
+        "traffic": 0,
+        "air": 0,
+        "perception": 1
+      }
+    },
+    "public": {
+      "schools": 1181,
+      "complete": 1054,
+      "missing_by_metric": {
+        "child": 0,
+        "incidents": 4,
+        "cafeteria": 55,
+        "traffic": 0,
+        "air": 0,
+        "perception": 78
+      }
+    }
+  },
+  "spearman_pairwise_correlations": {
+    "child": {
+      "child": 1.0,
+      "incidents": -0.0362,
+      "cafeteria": 0.0498,
+      "traffic": 0.4029,
+      "air": 0.0947,
+      "perception": -0.0915
+    },
+    "incidents": {
+      "child": -0.0362,
+      "incidents": 1.0,
+      "cafeteria": -0.0058,
+      "traffic": -0.105,
+      "air": -0.0724,
+      "perception": -0.2403
+    },
+    "cafeteria": {
+      "child": 0.0498,
+      "incidents": -0.0058,
+      "cafeteria": 1.0,
+      "traffic": 0.007,
+      "air": 0.0306,
+      "perception": -0.0017
+    },
+    "traffic": {
+      "child": 0.4029,
+      "incidents": -0.105,
+      "cafeteria": 0.007,
+      "traffic": 1.0,
+      "air": 0.5226,
+      "perception": -0.016
+    },
+    "air": {
+      "child": 0.0947,
+      "incidents": -0.0724,
+      "cafeteria": 0.0306,
+      "traffic": 0.5226,
+      "air": 1.0,
+      "perception": 0.0383
+    },
+    "perception": {
+      "child": -0.0915,
+      "incidents": -0.2403,
+      "cafeteria": -0.0017,
+      "traffic": -0.016,
+      "air": 0.0383,
+      "perception": 1.0
+    }
+  },
+  "sensitivity": {
+    "radius_100m": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 6.707,
+      "max_absolute_composite_points": 24.94
+    },
+    "radius_300m": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 4.581,
+      "max_absolute_composite_points": 21.95
+    },
+    "all_unknown_age_injured_as_children": {
+      "complete_cases": 1076,
+      "mean_absolute_composite_points": 1.633,
+      "max_absolute_composite_points": 15.29
+    }
+  }
+}

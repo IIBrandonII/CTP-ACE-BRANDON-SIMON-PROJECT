@@ -1,0 +1,34 @@
+{
+  "web/assets/app.js": [
+    "js/shared/catalog-state.js",
+    "js/shared/utilities.js",
+    "js/components/navigation.js",
+    "js/shared/school-search.js",
+    "js/features/home.js",
+    "js/features/neighborhood-preview.js",
+    "js/features/explore.js",
+    "js/features/map-engine.js",
+    "js/features/school-details.js",
+    "js/features/comparison-picker.js",
+    "js/features/comparison.js",
+    "js/features/methodology.js",
+    "js/features/family-decisions.js",
+    "js/routing.js",
+    "js/startup.js"
+  ],
+  "theme/scholytics.css": [
+    "theme/tokens.css",
+    "theme/foundations.css",
+    "theme/navigation.css",
+    "theme/home.css",
+    "theme/maps.css",
+    "theme/comparison-methodology.css",
+    "theme/dialogs.css",
+    "theme/responsive-print.css",
+    "theme/component-layout.css",
+    "theme/brand-motion.css",
+    "theme/workspace-refinements.css",
+    "theme/landing.css",
+    "theme/mobile-dock.css"
+  ]
+}
